@@ -1,0 +1,5582 @@
+[
+  {
+    "n": 1,
+    "title": "Introducing yourself and basic sentence structure",
+    "rule": "Put the person first. Link I to a name with am. In speech I am becomes I'm.",
+    "a": "Hi, what's your name?",
+    "b": "I am Maya. Nice to meet you!",
+    "quiz": "Hi, what's your name? I ____ Maya. Nice to meet you!",
+    "good": "am",
+    "bad": "are",
+    "read": "My name is Leo. I'm new here. Today is my first day at college.",
+    "task": "Introduce yourself to a classmate",
+    "words": [
+      {
+        "w": "introduce myself",
+        "m": "tell people who I am",
+        "id": 0,
+        "tone": "Neutral",
+        "examples": [
+          "I can introduce myself.",
+          "Could you help me introduce myself?",
+          "I need to introduce myself today.",
+          "Let's see if I can introduce myself.",
+          "When should I introduce myself?"
+        ],
+        "example": "I can introduce myself.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 1,
+        "w": "Nice",
+        "m": "pleasant",
+        "example": "Nice to meet you!",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 2,
+        "w": "meet",
+        "m": "see for the first time",
+        "example": "Nice to meet you!",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 3,
+        "w": "new",
+        "m": "recently arrived",
+        "example": "I'm new here.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 4,
+        "w": "college",
+        "m": "place for further study",
+        "example": "Today is my first day at college.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "Hi, I'm Riya. I'm new to this class. What's your name?"
+  },
+  {
+    "n": 2,
+    "title": "Subject pronouns: I, you, he, she, it, we, they",
+    "rule": "Replace names with pronouns. Use he or she for one person, it for a thing, we for a group including you, they for others.",
+    "a": "Who are those two?",
+    "b": "They are my neighbours.",
+    "quiz": "Who are those two? ____ are my neighbours.",
+    "good": "They",
+    "bad": "He",
+    "read": "Ana and I share a garden. We grow roses. They smell sweet.",
+    "task": "Introduce two neighbours",
+    "words": [
+      {
+        "w": "meet a neighbour",
+        "m": "see someone who lives near me",
+        "id": 5,
+        "tone": "Neutral",
+        "examples": [
+          "I can meet a neighbour.",
+          "Could you help me meet a neighbour?",
+          "I need to meet a neighbour today.",
+          "Let's see if I can meet a neighbour.",
+          "When should I meet a neighbour?"
+        ],
+        "example": "I can meet a neighbour.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 6,
+        "w": "neighbours",
+        "m": "people living nearby",
+        "example": "They are my neighbours.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 7,
+        "w": "share",
+        "m": "use together",
+        "example": "Ana and I share a garden.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 8,
+        "w": "garden",
+        "m": "space for growing plants",
+        "example": "Ana and I share a garden.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 9,
+        "w": "sweet",
+        "m": "pleasant like sugar",
+        "example": "They smell sweet.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      }
+    ],
+    "model": "This is Sam. He lives upstairs. We often walk to school together."
+  },
+  {
+    "n": 3,
+    "title": "Am, is and are in everyday sentences",
+    "rule": "Use am with I, is with one other person and are with you or a group.",
+    "a": "Is everyone ready?",
+    "b": "We are ready. Sam is outside.",
+    "quiz": "Is everyone ready? We ____ ready. Sam is outside.",
+    "good": "are",
+    "bad": "is",
+    "read": "I'm at the gate. My bags are heavy. The bus is late.",
+    "task": "Report where everyone is",
+    "words": [
+      {
+        "w": "get ready",
+        "m": "prepare to start",
+        "id": 10,
+        "tone": "Neutral",
+        "examples": [
+          "I can get ready.",
+          "Could you help me get ready?",
+          "I need to get ready today.",
+          "Let's see if I can get ready.",
+          "When should I get ready?"
+        ],
+        "example": "I can get ready.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 11,
+        "w": "outside",
+        "m": "not indoors",
+        "example": "Sam is outside.",
+        "tone": "Neutral",
+        "pos": "Adverb"
+      },
+      {
+        "id": 12,
+        "w": "gate",
+        "m": "entrance in a fence",
+        "example": "I'm at the gate.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 13,
+        "w": "heavy",
+        "m": "hard to lift",
+        "example": "My bags are heavy.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 14,
+        "w": "late",
+        "m": "after the expected time",
+        "example": "The bus is late.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "I'm at the gate. Ali is in the car. The others are inside."
+  },
+  {
+    "n": 4,
+    "title": "Positive and negative sentences",
+    "rule": "Put not after be to correct an idea. Isn't means is not.",
+    "a": "Is the shop open?",
+    "b": "It isn't open yet.",
+    "quiz": "Is the shop open? It ____ open yet.",
+    "good": "isn't",
+    "bad": "doesn't",
+    "read": "The lights are on. The door is shut. We're not open until nine.",
+    "task": "Correct a visitor's assumption",
+    "words": [
+      {
+        "w": "open the shop",
+        "m": "let customers inside",
+        "id": 15,
+        "tone": "Neutral",
+        "examples": [
+          "I can open the shop.",
+          "Could you help me open the shop?",
+          "I need to open the shop today.",
+          "Let's see if I can open the shop.",
+          "When should I open the shop?"
+        ],
+        "example": "I can open the shop.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 16,
+        "w": "yet",
+        "m": "up to now",
+        "example": "It isn't open yet.",
+        "tone": "Neutral",
+        "pos": "Adverb"
+      },
+      {
+        "id": 17,
+        "w": "lights",
+        "m": "things that give light",
+        "example": "The lights are on.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 18,
+        "w": "shut",
+        "m": "closed",
+        "example": "The door is shut.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 19,
+        "w": "until",
+        "m": "up to a time",
+        "example": "We're not open until nine.",
+        "tone": "Neutral",
+        "pos": "Preposition"
+      }
+    ],
+    "model": "The shop isn't open today. It's open tomorrow."
+  },
+  {
+    "n": 5,
+    "title": "Asking basic questions using be verbs",
+    "rule": "Move be before the subject for a yes or no question.",
+    "a": "I'm looking for my seat.",
+    "b": "Is this your ticket?",
+    "quiz": "I'm looking for my seat. ____ this your ticket?",
+    "good": "Is",
+    "bad": "Does",
+    "read": "Are you on train six? I'm on train seven. Our seats have the same number.",
+    "task": "Check a passenger's ticket",
+    "words": [
+      {
+        "w": "check a ticket",
+        "m": "make sure a travel pass is right",
+        "id": 20,
+        "tone": "Neutral",
+        "examples": [
+          "I can check a ticket.",
+          "Could you help me check a ticket?",
+          "I need to check a ticket today.",
+          "Let's see if I can check a ticket.",
+          "When should I check a ticket?"
+        ],
+        "example": "I can check a ticket.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 21,
+        "w": "seat",
+        "m": "place to sit",
+        "example": "I'm looking for my seat.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 22,
+        "w": "ticket",
+        "m": "pass for travel",
+        "example": "Is this your ticket?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 23,
+        "w": "train",
+        "m": "vehicles travelling on rails",
+        "example": "Are you on train six?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 24,
+        "w": "same",
+        "m": "identical",
+        "example": "Our seats have the same number.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      }
+    ],
+    "model": "Is this your ticket? Are you in seat five?"
+  },
+  {
+    "n": 6,
+    "title": "Have and has; talking about possessions",
+    "rule": "Use has for he, she or it. Use have for I, you, we and they.",
+    "a": "Do you have a spare key?",
+    "b": "No, my brother has one.",
+    "quiz": "Do you have a spare key? No, my brother ____ one.",
+    "good": "has",
+    "bad": "have",
+    "read": "I have a red bag. Kim has a blue one. Both bags have wheels.",
+    "task": "Compare two belongings",
+    "words": [
+      {
+        "w": "keep a spare key",
+        "m": "save an extra key",
+        "id": 25,
+        "tone": "Neutral",
+        "examples": [
+          "I can keep a spare key.",
+          "Could you help me keep a spare key?",
+          "I need to keep a spare key today.",
+          "Let's see if I can keep a spare key.",
+          "When should I keep a spare key?"
+        ],
+        "example": "I can keep a spare key.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 26,
+        "w": "spare",
+        "m": "extra",
+        "example": "Do you have a spare key?",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 27,
+        "w": "brother",
+        "m": "male sibling",
+        "example": "No, my brother has one.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 28,
+        "w": "Both",
+        "m": "the two together",
+        "example": "Both bags have wheels.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 29,
+        "w": "wheels",
+        "m": "round parts that roll",
+        "example": "Both bags have wheels.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "I have a blue pen. My friend has a green one."
+  },
+  {
+    "n": 7,
+    "title": "Do and does; talking about actions",
+    "rule": "Use does for one third person. Keep the action in its base form after does.",
+    "a": "Does Jo drive to work?",
+    "b": "No. Does she take the bus?",
+    "quiz": "Does Jo drive to work? No. Does she ____ the bus?",
+    "good": "take",
+    "bad": "takes",
+    "read": "I walk to work. Jo rides a bike. We meet at the office.",
+    "task": "Ask about a commute",
+    "words": [
+      {
+        "w": "take the bus",
+        "m": "travel by bus",
+        "id": 30,
+        "tone": "Neutral",
+        "examples": [
+          "I can take the bus.",
+          "Could you help me take the bus?",
+          "I need to take the bus today.",
+          "Let's see if I can take the bus.",
+          "When should I take the bus?"
+        ],
+        "example": "I can take the bus.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 31,
+        "w": "drive",
+        "m": "control a car",
+        "example": "Does Jo drive to work?",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 32,
+        "w": "walk",
+        "m": "go on foot",
+        "example": "I walk to work.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 33,
+        "w": "rides",
+        "m": "travels on",
+        "example": "Jo rides a bike.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 34,
+        "w": "office",
+        "m": "place for desk work",
+        "example": "We meet at the office.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "Do you drive to work? Does your brother cycle?"
+  },
+  {
+    "n": 8,
+    "title": "Nouns and naming objects around you",
+    "rule": "A noun names a person, place or thing. Put a before one ordinary countable item starting with a consonant sound.",
+    "a": "What's on the desk?",
+    "b": "There's a lamp by the phone.",
+    "quiz": "What's on the desk? There's a ____ by the phone.",
+    "good": "lamp",
+    "bad": "bright",
+    "read": "My desk faces a window. A notebook sits beside the lamp. My phone is in a drawer.",
+    "task": "Name objects in your room",
+    "words": [
+      {
+        "w": "switch on the lamp",
+        "m": "make the light come on",
+        "id": 35,
+        "tone": "Neutral",
+        "examples": [
+          "I can switch on the lamp.",
+          "Could you help me switch on the lamp?",
+          "I need to switch on the lamp today.",
+          "Let's see if I can switch on the lamp.",
+          "When should I switch on the lamp?"
+        ],
+        "example": "I can switch on the lamp.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 36,
+        "w": "desk",
+        "m": "table for work",
+        "example": "What's on the desk?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 37,
+        "w": "lamp",
+        "m": "light with a stand",
+        "example": "There's a lamp by the phone.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 38,
+        "w": "beside",
+        "m": "next to",
+        "example": "A notebook sits beside the lamp.",
+        "tone": "Neutral",
+        "pos": "Preposition"
+      },
+      {
+        "id": 39,
+        "w": "drawer",
+        "m": "storage box that slides out",
+        "example": "My phone is in a drawer.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "There's a lamp on my desk and a chair by the window."
+  },
+  {
+    "n": 9,
+    "title": "Singular and plural nouns",
+    "rule": "Add s for most plurals and es after ch. Learn irregular pairs like child and children together.",
+    "a": "How big is the family?",
+    "b": "Two adults and three children.",
+    "quiz": "How big is the family? Two adults and three ____.",
+    "good": "children",
+    "bad": "childs",
+    "read": "There are two benches in the park. Four children sit on one. The other is empty.",
+    "task": "Count people and objects",
+    "words": [
+      {
+        "w": "count the seats",
+        "m": "find how many places there are",
+        "id": 40,
+        "tone": "Neutral",
+        "examples": [
+          "I can count the seats.",
+          "Could you help me count the seats?",
+          "I need to count the seats today.",
+          "Let's see if I can count the seats.",
+          "When should I count the seats?"
+        ],
+        "example": "I can count the seats.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 41,
+        "w": "adults",
+        "m": "grown people",
+        "example": "Two adults and three children.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 42,
+        "w": "benches",
+        "m": "long seats",
+        "example": "There are two benches in the park.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 43,
+        "w": "park",
+        "m": "public green space",
+        "example": "There are two benches in the park.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 44,
+        "w": "empty",
+        "m": "holding nothing",
+        "example": "The other is empty.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      }
+    ],
+    "model": "I can see two children and three bikes."
+  },
+  {
+    "n": 10,
+    "title": "Articles: a, an and the",
+    "rule": "Choose a or an by sound. Use the once both people know which item you mean.",
+    "a": "What did you buy?",
+    "b": "I bought an umbrella. The umbrella broke!",
+    "quiz": "What did you buy? I bought ____ umbrella. The umbrella broke!",
+    "good": "an",
+    "bad": "a",
+    "read": "I saw a coat and an orange hat. The coat was cheap. I bought the hat.",
+    "task": "Describe a purchase twice",
+    "words": [
+      {
+        "w": "buy an umbrella",
+        "m": "get protection from rain by paying",
+        "id": 45,
+        "tone": "Neutral",
+        "examples": [
+          "I can buy an umbrella.",
+          "Could you help me buy an umbrella?",
+          "I need to buy an umbrella today.",
+          "Let's see if I can buy an umbrella.",
+          "When should I buy an umbrella?"
+        ],
+        "example": "I can buy an umbrella.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 46,
+        "w": "bought",
+        "m": "paid for",
+        "example": "I bought an umbrella.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 47,
+        "w": "broke",
+        "m": "stopped working",
+        "example": "The umbrella broke!",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 48,
+        "w": "coat",
+        "m": "outer layer of clothing",
+        "example": "I saw a coat and an orange hat.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 49,
+        "w": "cheap",
+        "m": "low in price",
+        "example": "The coat was cheap.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      }
+    ],
+    "model": "I bought a shirt. The shirt is too big."
+  },
+  {
+    "n": 11,
+    "title": "Countable and uncountable nouns",
+    "rule": "Count units like cups. Rice and water usually need a unit to take a number.",
+    "a": "What do we need?",
+    "b": "Two bags of rice and some milk.",
+    "quiz": "What do we need? Two ____ of rice and some milk.",
+    "good": "bags",
+    "bad": "bag",
+    "read": "We have bread and cheese. I cut three slices of bread. There's no milk left.",
+    "task": "Make a shopping list with quantities",
+    "words": [
+      {
+        "w": "slice the bread",
+        "m": "cut a loaf into thin pieces",
+        "id": 50,
+        "tone": "Neutral",
+        "examples": [
+          "I can slice the bread.",
+          "Could you help me slice the bread?",
+          "I need to slice the bread today.",
+          "Let's see if I can slice the bread.",
+          "When should I slice the bread?"
+        ],
+        "example": "I can slice the bread.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 51,
+        "w": "bags",
+        "m": "flexible containers",
+        "example": "Two bags of rice and some milk.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 52,
+        "w": "rice",
+        "m": "grain used in meals",
+        "example": "Two bags of rice and some milk.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 53,
+        "w": "slices",
+        "m": "thin pieces",
+        "example": "I cut three slices of bread.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 54,
+        "w": "left",
+        "m": "remaining",
+        "example": "There's no milk left.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      }
+    ],
+    "model": "Please buy two bottles of milk and a bag of rice."
+  },
+  {
+    "n": 12,
+    "title": "This, that, these and those",
+    "rule": "Point nearby with this or these and further away with that or those. Match the number.",
+    "a": "Which shoes fit?",
+    "b": "These here fit. Those over there hurt.",
+    "quiz": "Which shoes fit? ____ here fit. Those over there hurt.",
+    "good": "These",
+    "bad": "This",
+    "read": "This shelf is low. These boots are mine. That box above us holds sandals.",
+    "task": "Point out near and distant items",
+    "words": [
+      {
+        "w": "try these on",
+        "m": "put these on to check the fit",
+        "id": 55,
+        "tone": "Neutral",
+        "examples": [
+          "I can try these on.",
+          "Could you help me try these on?",
+          "I need to try these on today.",
+          "Let's see if I can try these on.",
+          "When should I try these on?"
+        ],
+        "example": "I can try these on.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 56,
+        "w": "fit",
+        "m": "are the right size",
+        "example": "Which shoes fit?",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 57,
+        "w": "hurt",
+        "m": "cause pain",
+        "example": "Those over there hurt.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 58,
+        "w": "shelf",
+        "m": "flat storage surface",
+        "example": "This shelf is low.",
+        "tone": "Neutral",
+        "pos": "Preposition"
+      },
+      {
+        "id": 59,
+        "w": "above",
+        "m": "higher than",
+        "example": "That box above us holds sandals.",
+        "tone": "Neutral",
+        "pos": "Adverb"
+      }
+    ],
+    "model": "These shoes fit, but those boots are too small."
+  },
+  {
+    "n": 13,
+    "title": "Possessives: my, your, his, her, our and their",
+    "rule": "Put my, your, his, her, our or their before a noun to show who it belongs to.",
+    "a": "Is this your room?",
+    "b": "Yes, we share it. It's our room.",
+    "quiz": "Is this your room? Yes, we share it. It's ____ room.",
+    "good": "our",
+    "bad": "us",
+    "read": "My sister keeps her books here. Our parents keep their photos upstairs.",
+    "task": "Show a guest around",
+    "words": [
+      {
+        "w": "share a room",
+        "m": "use the same room as someone else",
+        "id": 60,
+        "tone": "Neutral",
+        "examples": [
+          "I can share a room.",
+          "Could you help me share a room?",
+          "I need to share a room today.",
+          "Let's see if I can share a room.",
+          "When should I share a room?"
+        ],
+        "example": "I can share a room.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 61,
+        "w": "room",
+        "m": "part of a building",
+        "example": "Is this your room?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 62,
+        "w": "sister",
+        "m": "female sibling",
+        "example": "My sister keeps her books here.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 63,
+        "w": "parents",
+        "m": "mother and father or other carers",
+        "example": "Our parents keep their photos upstairs.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 64,
+        "w": "upstairs",
+        "m": "on a higher floor",
+        "example": "Our parents keep their photos upstairs.",
+        "tone": "Neutral",
+        "pos": "Adverb"
+      }
+    ],
+    "model": "This is our kitchen. My cups are here and her plates are there."
+  },
+  {
+    "n": 14,
+    "title": "Object pronouns: me, him, her, us and them",
+    "rule": "Use me, him, her, us or them after a verb or preposition. Use subject forms before the verb.",
+    "a": "Can you call the twins?",
+    "b": "Sure, I'll call them now.",
+    "quiz": "Can you call the twins? Sure, I'll call ____ now.",
+    "good": "them",
+    "bad": "they",
+    "read": "Mia helps me with maths. I help her with art. Our teacher helps us both.",
+    "task": "Explain who helps whom",
+    "words": [
+      {
+        "w": "give them a hand",
+        "m": "help those people",
+        "id": 65,
+        "tone": "Casual",
+        "examples": [
+          "I can give them a hand.",
+          "Could you help me give them a hand?",
+          "I need to give them a hand today.",
+          "Let's see if I can give them a hand.",
+          "When should I give them a hand?"
+        ],
+        "example": "I can give them a hand.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 66,
+        "w": "call",
+        "m": "contact by phone",
+        "example": "Can you call the twins?",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 67,
+        "w": "twins",
+        "m": "two siblings born together",
+        "example": "Can you call the twins?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 68,
+        "w": "maths",
+        "m": "study of numbers",
+        "example": "Mia helps me with maths.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 69,
+        "w": "teacher",
+        "m": "person who helps others learn",
+        "example": "Our teacher helps us both.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "Mira helps me read. I help her write."
+  },
+  {
+    "n": 15,
+    "title": "Adjectives and describing people",
+    "rule": "Describe a noun before it or after be. Adjectives stay the same in the plural.",
+    "a": "What's your coach like?",
+    "b": "She's patient and kind.",
+    "quiz": "What's your coach like? She's ____ and kind.",
+    "good": "patient",
+    "bad": "patiently",
+    "read": "Our new coach is quiet. She listens carefully. Even shy players ask her questions.",
+    "task": "Describe a person through their actions",
+    "words": [
+      {
+        "w": "stay calm",
+        "m": "remain relaxed",
+        "id": 70,
+        "tone": "Neutral",
+        "examples": [
+          "I can stay calm.",
+          "Could you help me stay calm?",
+          "I need to stay calm today.",
+          "Let's see if I can stay calm.",
+          "When should I stay calm?"
+        ],
+        "example": "I can stay calm.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 71,
+        "w": "coach",
+        "m": "person who trains a team",
+        "example": "What's your coach like?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 72,
+        "w": "patient",
+        "m": "able to wait calmly",
+        "example": "She's patient and kind.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 73,
+        "w": "quiet",
+        "m": "making little noise",
+        "example": "Our new coach is quiet.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 74,
+        "w": "shy",
+        "m": "nervous with people",
+        "example": "Even shy players ask her questions.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      }
+    ],
+    "model": "My friend is patient. He listens when I need time to speak."
+  },
+  {
+    "n": 16,
+    "title": "Action verbs and everyday activities",
+    "rule": "An action verb shows what happens. Put the object after it when the action needs a target.",
+    "a": "What do you do before breakfast?",
+    "b": "I wash my face and stretch.",
+    "quiz": "What do you do before breakfast? I ____ my face and stretch.",
+    "good": "wash",
+    "bad": "washing",
+    "read": "I wake up early. I feed the cat. Then I open the curtains and make tea.",
+    "task": "Narrate three morning actions",
+    "words": [
+      {
+        "w": "make tea",
+        "m": "prepare a hot drink",
+        "id": 75,
+        "tone": "Neutral",
+        "examples": [
+          "I can make tea.",
+          "Could you help me make tea?",
+          "I need to make tea today.",
+          "Let's see if I can make tea.",
+          "When should I make tea?"
+        ],
+        "example": "I can make tea.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 76,
+        "w": "before",
+        "m": "earlier than",
+        "example": "What do you do before breakfast?",
+        "tone": "Neutral",
+        "pos": "Preposition"
+      },
+      {
+        "id": 77,
+        "w": "stretch",
+        "m": "extend the body",
+        "example": "I wash my face and stretch.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 78,
+        "w": "feed",
+        "m": "give food to",
+        "example": "I feed the cat.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 79,
+        "w": "curtains",
+        "m": "fabric window covers",
+        "example": "Then I open the curtains and make tea.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "I wash my face, brush my teeth and make breakfast. Then I leave for work."
+  },
+  {
+    "n": 17,
+    "title": "Subject–verb agreement",
+    "rule": "Match the verb to the subject. Add s for one third person in a present habit.",
+    "a": "Who cooks at home?",
+    "b": "Dad cooks and we clean.",
+    "quiz": "Who cooks at home? Dad ____ and we clean.",
+    "good": "cooks",
+    "bad": "cook",
+    "read": "My brothers wash dishes. Mum dries them. Everyone shares the work.",
+    "task": "Divide household chores",
+    "words": [
+      {
+        "w": "wash the dishes",
+        "m": "clean the plates",
+        "id": 80,
+        "tone": "Neutral",
+        "examples": [
+          "I can wash the dishes.",
+          "Could you help me wash the dishes?",
+          "I need to wash the dishes today.",
+          "Let's see if I can wash the dishes.",
+          "When should I wash the dishes?"
+        ],
+        "example": "I can wash the dishes.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 81,
+        "w": "cooks",
+        "m": "prepares meals",
+        "example": "Who cooks at home?",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 82,
+        "w": "clean",
+        "m": "remove dirt",
+        "example": "Dad cooks and we clean.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 83,
+        "w": "dries",
+        "m": "removes water from",
+        "example": "Mum dries them.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 84,
+        "w": "shares",
+        "m": "takes a part in",
+        "example": "Everyone shares the work.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      }
+    ],
+    "model": "Hi everyone, Max cooks tonight. We wash the dishes and Tara cleans the table."
+  },
+  {
+    "n": 18,
+    "title": "Present simple: habits and routines",
+    "rule": "Use the present simple for repeated actions. Add a time phrase to show the routine.",
+    "a": "When do you study?",
+    "b": "I study after dinner every night.",
+    "quiz": "When do you study? I ____ after dinner every night.",
+    "good": "study",
+    "bad": "am study",
+    "read": "On weekdays I read on the train. At weekends I study at home. Sundays are for revision.",
+    "task": "Describe your study routine",
+    "words": [
+      {
+        "w": "study at home",
+        "m": "learn in my own house",
+        "id": 85,
+        "tone": "Neutral",
+        "examples": [
+          "I can study at home.",
+          "Could you help me study at home?",
+          "I need to study at home today.",
+          "Let's see if I can study at home.",
+          "When should I study at home?"
+        ],
+        "example": "I can study at home.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 86,
+        "w": "after",
+        "m": "later than",
+        "example": "I study after dinner every night.",
+        "tone": "Neutral",
+        "pos": "Preposition"
+      },
+      {
+        "id": 87,
+        "w": "weekdays",
+        "m": "Monday to Friday",
+        "example": "On weekdays I read on the train.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 88,
+        "w": "weekends",
+        "m": "Saturdays and Sundays",
+        "example": "At weekends I study at home.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 89,
+        "w": "revision",
+        "m": "study of earlier lessons",
+        "example": "Sundays are for revision.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "I read for ten minutes before breakfast. At night I practise speaking with a friend."
+  },
+  {
+    "n": 19,
+    "title": "Present simple: questions and negatives",
+    "rule": "Use don't or doesn't plus the base verb to deny a habit. Start questions with do or does.",
+    "a": "Does Pat drink coffee?",
+    "b": "No, Pat doesn't drink coffee.",
+    "quiz": "Does Pat drink coffee? No, Pat doesn't ____ coffee.",
+    "good": "drink",
+    "bad": "drinks",
+    "read": "I don't eat meat. My partner eats fish. Do we cook together? Yes, every evening.",
+    "task": "Interview a friend about food",
+    "words": [
+      {
+        "w": "eat out",
+        "m": "have a meal at a restaurant",
+        "id": 90,
+        "tone": "Neutral",
+        "examples": [
+          "I can eat out.",
+          "Could you help me eat out?",
+          "I need to eat out today.",
+          "Let's see if I can eat out.",
+          "When should I eat out?"
+        ],
+        "example": "I can eat out.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 91,
+        "w": "coffee",
+        "m": "drink made from roasted beans",
+        "example": "Does Pat drink coffee?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 92,
+        "w": "meat",
+        "m": "animal flesh used as food",
+        "example": "I don't eat meat.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 93,
+        "w": "partner",
+        "m": "person sharing a life or task",
+        "example": "My partner eats fish.",
+        "tone": "Neutral",
+        "pos": "Adverb"
+      },
+      {
+        "id": 94,
+        "w": "together",
+        "m": "with each other",
+        "example": "Do we cook together?",
+        "tone": "Neutral",
+        "pos": "Adverb"
+      }
+    ],
+    "model": "Hi Jo, do you eat fish? I don't eat meat, so I'm planning a vegetable curry."
+  },
+  {
+    "n": 20,
+    "title": "Present continuous: actions happening now",
+    "rule": "Use be plus an ing form for an action in progress. Drop silent e in make.",
+    "a": "Can you talk now?",
+    "b": "Sorry, I'm making lunch.",
+    "quiz": "Can you talk now? Sorry, I'm ____ lunch.",
+    "good": "making",
+    "bad": "make",
+    "read": "The soup is boiling. I'm cutting onions. My eyes are watering and the phone is ringing.",
+    "task": "Give a live kitchen update",
+    "words": [
+      {
+        "w": "cut up onions",
+        "m": "divide onions into pieces",
+        "id": 95,
+        "tone": "Neutral",
+        "examples": [
+          "I can cut up onions.",
+          "Could you help me cut up onions?",
+          "I need to cut up onions today.",
+          "Let's see if I can cut up onions.",
+          "When should I cut up onions?"
+        ],
+        "example": "I can cut up onions.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 96,
+        "w": "lunch",
+        "m": "midday meal",
+        "example": "Sorry, I'm making lunch.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 97,
+        "w": "boiling",
+        "m": "bubbling from heat",
+        "example": "The soup is boiling.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 98,
+        "w": "onions",
+        "m": "strong tasting vegetables",
+        "example": "I'm cutting onions.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 99,
+        "w": "ringing",
+        "m": "making a repeated sound",
+        "example": "My eyes are watering and the phone is ringing.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "Can I call later? I'm cooking rice and my daughter is setting the table."
+  },
+  {
+    "n": 21,
+    "title": "Present simple versus present continuous",
+    "rule": "Use a simple verb for a habit and be plus ing for a temporary change. State verbs like know usually stay simple.",
+    "a": "Are you working from home today?",
+    "b": "Yes, but I usually work downtown.",
+    "quiz": "Are you working from home today? Yes, but I usually ____ downtown.",
+    "good": "work",
+    "bad": "am working",
+    "read": "I normally cycle to work. Today it's raining, so I'm taking a taxi. My bike is staying home.",
+    "task": "Contrast today with a normal day",
+    "words": [
+      {
+        "w": "work remotely",
+        "m": "do my job away from the office",
+        "id": 100,
+        "tone": "Neutral",
+        "examples": [
+          "I can work remotely.",
+          "Could you help me work remotely?",
+          "I need to work remotely today.",
+          "Let's see if I can work remotely.",
+          "When should I work remotely?"
+        ],
+        "example": "I can work remotely.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 101,
+        "w": "usually",
+        "m": "most of the time",
+        "example": "Yes, but I usually work downtown.",
+        "tone": "Neutral",
+        "pos": "Adverb"
+      },
+      {
+        "id": 102,
+        "w": "downtown",
+        "m": "in the city centre",
+        "example": "Yes, but I usually work downtown.",
+        "tone": "Neutral",
+        "pos": "Adverb"
+      },
+      {
+        "id": 103,
+        "w": "cycle",
+        "m": "travel by bike",
+        "example": "I normally cycle to work.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 104,
+        "w": "taxi",
+        "m": "car hired with a driver",
+        "example": "Today it's raining, so I'm taking a taxi.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "I usually walk to class. Today I'm taking a bus because my ankle hurts."
+  },
+  {
+    "n": 22,
+    "title": "Adverbs of frequency: always, usually, often, sometimes and never",
+    "rule": "Place always, usually, often, sometimes or never before a main verb and after be. Never already carries negative meaning.",
+    "a": "Do you often miss practice?",
+    "b": "No, I'm never late.",
+    "quiz": "Do you often miss practice? No, I'm ____.",
+    "good": "never late",
+    "bad": "late never",
+    "read": "I always pack my kit at night. I sometimes forget water. My coach usually brings extra bottles.",
+    "task": "Rank your exercise habits",
+    "words": [
+      {
+        "w": "pack my bag",
+        "m": "put things in my bag",
+        "id": 105,
+        "tone": "Neutral",
+        "examples": [
+          "I can pack my bag.",
+          "Could you help me pack my bag?",
+          "I need to pack my bag today.",
+          "Let's see if I can pack my bag.",
+          "When should I pack my bag?"
+        ],
+        "example": "I can pack my bag.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 106,
+        "w": "often",
+        "m": "many times",
+        "example": "Do you often miss practice?",
+        "tone": "Neutral",
+        "pos": "Adverb"
+      },
+      {
+        "id": 107,
+        "w": "kit",
+        "m": "equipment for an activity",
+        "example": "I always pack my kit at night.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 108,
+        "w": "forget",
+        "m": "fail to remember",
+        "example": "I sometimes forget water.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 109,
+        "w": "extra",
+        "m": "more than usual",
+        "example": "My coach usually brings extra bottles.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      }
+    ],
+    "model": "I always walk after lunch. I sometimes swim, but I never run at night."
+  },
+  {
+    "n": 23,
+    "title": "Prepositions of time: in, on and at",
+    "rule": "Use at for clock times, on for days and in for months. Say at night but in the morning.",
+    "a": "When does the course start?",
+    "b": "On Monday at ten.",
+    "quiz": "When does the course start? ____ Monday at ten.",
+    "good": "On",
+    "bad": "In",
+    "read": "Classes begin in June. We meet on Fridays at noon. In July we move online.",
+    "task": "Arrange a class",
+    "words": [
+      {
+        "w": "sign up for class",
+        "m": "join a course",
+        "id": 110,
+        "tone": "Neutral",
+        "examples": [
+          "I can sign up for class.",
+          "Could you help me sign up for class?",
+          "I need to sign up for class today.",
+          "Let's see if I can sign up for class.",
+          "When should I sign up for class?"
+        ],
+        "example": "I can sign up for class.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 111,
+        "w": "course",
+        "m": "series of lessons",
+        "example": "When does the course start?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 112,
+        "w": "begin",
+        "m": "start",
+        "example": "Classes begin in June.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 113,
+        "w": "noon",
+        "m": "twelve in the daytime",
+        "example": "We meet on Fridays at noon.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 114,
+        "w": "online",
+        "m": "using the internet",
+        "example": "In July we move online.",
+        "tone": "Neutral",
+        "pos": "Adverb"
+      }
+    ],
+    "model": "Our course starts in May. Let's meet on Tuesday at nine outside the library."
+  },
+  {
+    "n": 24,
+    "title": "Prepositions of place and movement",
+    "rule": "Use in for position inside and into for movement inside. Through describes a path from one side to another.",
+    "a": "How do I find the café?",
+    "b": "Walk through the gate and turn left.",
+    "quiz": "How do I find the café? Walk ____ the gate and turn left.",
+    "good": "through",
+    "bad": "during",
+    "read": "The café is beside a bridge. Walk across the bridge. The entrance is on your right.",
+    "task": "Guide someone from a landmark",
+    "words": [
+      {
+        "w": "cross the bridge",
+        "m": "get to the other side",
+        "id": 115,
+        "tone": "Neutral",
+        "examples": [
+          "I can cross the bridge.",
+          "Could you help me cross the bridge?",
+          "I need to cross the bridge today.",
+          "Let's see if I can cross the bridge.",
+          "When should I cross the bridge?"
+        ],
+        "example": "I can cross the bridge.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 116,
+        "w": "through",
+        "m": "from one side to another",
+        "example": "Walk through the gate and turn left.",
+        "tone": "Neutral",
+        "pos": "Preposition"
+      },
+      {
+        "id": 117,
+        "w": "turn",
+        "m": "change direction",
+        "example": "Walk through the gate and turn left.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 118,
+        "w": "bridge",
+        "m": "structure over a gap",
+        "example": "The café is beside a bridge.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 119,
+        "w": "entrance",
+        "m": "way in",
+        "example": "The entrance is on your right.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "Walk through the gate, cross the garden and turn right. I'm inside the café."
+  },
+  {
+    "n": 25,
+    "title": "Wh-questions: what, why, where, when, who and how",
+    "rule": "Choose what for things, why for reasons, where for places, when for time, who for people and how for method. Skip do when who is the subject.",
+    "a": "I missed the party.",
+    "b": "Why did you miss it? Were you ill?",
+    "quiz": "I missed the party. ____ did you miss it? Were you ill?",
+    "good": "Why",
+    "bad": "Where",
+    "read": "Who organised the picnic? Sara did. We met by the lake because the park was closed.",
+    "task": "Ask for missing details about an event",
+    "words": [
+      {
+        "w": "organise a picnic",
+        "m": "plan an outdoor meal",
+        "id": 120,
+        "tone": "Neutral",
+        "examples": [
+          "I can organise a picnic.",
+          "Could you help me organise a picnic?",
+          "I need to organise a picnic today.",
+          "Let's see if I can organise a picnic.",
+          "When should I organise a picnic?"
+        ],
+        "example": "I can organise a picnic.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 121,
+        "w": "missed",
+        "m": "failed to attend",
+        "example": "I missed the party.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 122,
+        "w": "ill",
+        "m": "unwell",
+        "example": "Were you ill?",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 123,
+        "w": "organised",
+        "m": "planned and arranged",
+        "example": "Who organised the picnic?",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 124,
+        "w": "lake",
+        "m": "large area of inland water",
+        "example": "We met by the lake because the park was closed.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "Where did you meet? Who came with you? How did you get home?"
+  },
+  {
+    "n": 26,
+    "title": "Numbers, dates, time and money",
+    "rule": "Use ordinal numbers for dates and cardinal numbers for prices. Half past means thirty minutes after the hour.",
+    "a": "How much is a ticket?",
+    "b": "It's twelve pounds.",
+    "quiz": "How much is a ticket? It's ____ pounds.",
+    "good": "twelve",
+    "bad": "twelfth",
+    "read": "The show is on the third of May. Doors open at half past six. Two tickets cost twenty pounds.",
+    "task": "Book tickets and confirm the total",
+    "words": [
+      {
+        "w": "book a seat",
+        "m": "reserve a place",
+        "id": 125,
+        "tone": "Neutral",
+        "examples": [
+          "I can book a seat.",
+          "Could you help me book a seat?",
+          "I need to book a seat today.",
+          "Let's see if I can book a seat.",
+          "When should I book a seat?"
+        ],
+        "example": "I can book a seat.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 126,
+        "w": "pounds",
+        "m": "units of British money",
+        "example": "It's twelve pounds.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 127,
+        "w": "show",
+        "m": "public performance",
+        "example": "The show is on the third of May.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 128,
+        "w": "half past",
+        "m": "thirty minutes after",
+        "example": "Doors open at half past six.",
+        "tone": "Neutral",
+        "pos": "Adverb"
+      },
+      {
+        "id": 129,
+        "w": "cost",
+        "m": "have a price of",
+        "example": "Two tickets cost twenty pounds.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      }
+    ],
+    "model": "I'd like two tickets for the fifth of June at six. Is that thirty pounds in total?"
+  },
+  {
+    "n": 27,
+    "title": "Some, any, much, many and enough",
+    "rule": "Use many with countable plurals and much with mass nouns. Use some in offers, any in neutral questions and enough before nouns.",
+    "a": "Do we have enough cups?",
+    "b": "Yes, but how much juice is left?",
+    "quiz": "Do we have enough cups? Yes, but how ____ juice is left?",
+    "good": "much",
+    "bad": "many",
+    "read": "There isn't much juice. We have some apples but no ice. Is there any water in the fridge?",
+    "task": "Check supplies for a party",
+    "words": [
+      {
+        "w": "run out of juice",
+        "m": "use the last of the drink",
+        "id": 130,
+        "tone": "Neutral",
+        "examples": [
+          "I can run out of juice.",
+          "Could you help me run out of juice?",
+          "I need to run out of juice today.",
+          "Let's see if I can run out of juice.",
+          "When should I run out of juice?"
+        ],
+        "example": "I can run out of juice.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 131,
+        "w": "enough",
+        "m": "as much as needed",
+        "example": "Do we have enough cups?",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 132,
+        "w": "juice",
+        "m": "drink from fruit",
+        "example": "Yes, but how much juice is left?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 133,
+        "w": "ice",
+        "m": "frozen water",
+        "example": "We have some apples but no ice.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 134,
+        "w": "fridge",
+        "m": "cold storage for food",
+        "example": "Is there any water in the fridge?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "Do we have enough plates? I can bring some paper cups. How much water do we need?"
+  },
+  {
+    "n": 28,
+    "title": "Connecting sentences using and, but, because and so",
+    "rule": "Join additions with and, contrasts with but, reasons with because and results with so.",
+    "a": "Why are you walking?",
+    "b": "I missed the bus, so I'm walking.",
+    "quiz": "Why are you walking? I missed the bus, ____ I'm walking.",
+    "good": "so",
+    "bad": "because",
+    "read": "I was tired but hungry. I stopped because I saw a bakery. I bought a roll and ate it outside.",
+    "task": "Connect a problem to its result",
+    "words": [
+      {
+        "w": "grab a bite",
+        "m": "eat something quickly",
+        "id": 135,
+        "tone": "Casual",
+        "examples": [
+          "I can grab a bite.",
+          "Could you help me grab a bite?",
+          "I need to grab a bite today.",
+          "Let's see if I can grab a bite.",
+          "When should I grab a bite?"
+        ],
+        "example": "I can grab a bite.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 136,
+        "w": "tired",
+        "m": "needing rest",
+        "example": "I was tired but hungry.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 137,
+        "w": "hungry",
+        "m": "wanting food",
+        "example": "I was tired but hungry.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 138,
+        "w": "bakery",
+        "m": "shop selling bread",
+        "example": "I stopped because I saw a bakery.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 139,
+        "w": "roll",
+        "m": "small round bread",
+        "example": "I bought a roll and ate it outside.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "My train is late, so I'm taking a taxi. I'm tired but happy to be coming home."
+  },
+  {
+    "n": 29,
+    "title": "Everyday conversations and foundation revision",
+    "rule": "Confirm shared information with a short tag. Reverse the positive or negative and repeat the helper.",
+    "a": "We're meeting at six, aren't we?",
+    "b": "Yes, outside the library.",
+    "quiz": "We're meeting at six, ____? Yes, outside the library.",
+    "good": "aren't we",
+    "bad": "isn't it",
+    "read": "You have my number, don't you? Call me if you're late. I'll wait by the steps until ten past six.",
+    "task": "Confirm a plan and offer a backup",
+    "words": [
+      {
+        "w": "meet up",
+        "m": "come together socially",
+        "id": 140,
+        "tone": "Casual",
+        "examples": [
+          "I can meet up.",
+          "Could you help me meet up?",
+          "I need to meet up today.",
+          "Let's see if I can meet up.",
+          "When should I meet up?"
+        ],
+        "example": "I can meet up.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 141,
+        "w": "library",
+        "m": "place to borrow books",
+        "example": "Yes, outside the library.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 142,
+        "w": "number",
+        "m": "phone contact details",
+        "example": "You have my number, don't you?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 143,
+        "w": "wait",
+        "m": "stay until something happens",
+        "example": "I'll wait by the steps until ten past six.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 144,
+        "w": "steps",
+        "m": "stairs",
+        "example": "I'll wait by the steps until ten past six.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "We're meeting at noon, aren't we? If the café is closed, let's meet at the park."
+  },
+  {
+    "n": 30,
+    "title": "Foundation assessment and personalised mistake review",
+    "rule": "Check the subject first, then choose be for a description or do for a simple action question.",
+    "a": "Where do you live?",
+    "b": "I live near the market. I'm a student.",
+    "quiz": "Where do you live? I ____ near the market. I'm a student.",
+    "good": "live",
+    "bad": "am live",
+    "read": "My name is Noor. I study design and work on Saturdays. Today I'm showing a new student around campus.",
+    "task": "Introduce yourself, describe a habit and ask a question",
+    "words": [
+      {
+        "w": "show someone around",
+        "m": "give a short tour",
+        "id": 145,
+        "tone": "Neutral",
+        "examples": [
+          "I can show someone around.",
+          "Could you help me show someone around?",
+          "I need to show someone around today.",
+          "Let's see if I can show someone around.",
+          "When should I show someone around?"
+        ],
+        "example": "I can show someone around.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 146,
+        "w": "market",
+        "m": "place with many sellers",
+        "example": "I live near the market.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 147,
+        "w": "student",
+        "m": "person studying",
+        "example": "I'm a student.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 148,
+        "w": "design",
+        "m": "planning how things look or work",
+        "example": "I study design and work on Saturdays.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 149,
+        "w": "campus",
+        "m": "grounds of a college",
+        "example": "Today I'm showing a new student around campus.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "I'm Dev. I study at night and work in a shop during the day. What do you do?"
+  },
+  {
+    "n": 31,
+    "title": "Past simple: regular verbs",
+    "rule": "Add ed to a regular verb for a finished action. After a consonant plus y, change y to i before ed.",
+    "a": "How was the weekend?",
+    "b": "We visited my aunt and stayed overnight.",
+    "quiz": "How was the weekend? We ____ my aunt and stayed overnight.",
+    "good": "visited",
+    "bad": "visit",
+    "read": "We planned a short visit. A storm started after dinner, so we stayed. In the morning we helped repair a fence.",
+    "task": "Send a weekend update",
+    "words": [
+      {
+        "w": "stay overnight",
+        "m": "sleep there for one night",
+        "id": 150,
+        "tone": "Neutral",
+        "examples": [
+          "I can stay overnight.",
+          "Could you help me stay overnight?",
+          "I need to stay overnight today.",
+          "Let's see if I can stay overnight.",
+          "When should I stay overnight?"
+        ],
+        "example": "I can stay overnight.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 151,
+        "w": "visited",
+        "m": "went to see",
+        "example": "We visited my aunt and stayed overnight.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 152,
+        "w": "aunt",
+        "m": "parent's sister or sibling's wife",
+        "example": "We visited my aunt and stayed overnight.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 153,
+        "w": "storm",
+        "m": "severe weather",
+        "example": "A storm started after dinner, so we stayed.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 154,
+        "w": "repair",
+        "m": "fix",
+        "example": "In the morning we helped repair a fence.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      }
+    ],
+    "model": "On Saturday I visited my grandparents. We cooked lunch and talked about school. I stayed until sunset."
+  },
+  {
+    "n": 32,
+    "title": "Past simple: irregular verbs",
+    "rule": "Learn irregular past forms as pairs like go and went. Use the same past form for all subjects except be.",
+    "a": "Did you find a gift?",
+    "b": "Yes, I bought a scarf.",
+    "quiz": "Did you find a gift? Yes, I ____ a scarf.",
+    "good": "bought",
+    "bad": "buyed",
+    "read": "I went to the market and saw a handmade scarf. The seller told me its story. I took it home for my mother.",
+    "task": "Retell a shopping trip",
+    "words": [
+      {
+        "w": "pick out a gift",
+        "m": "choose a present",
+        "id": 155,
+        "tone": "Neutral",
+        "examples": [
+          "I can pick out a gift.",
+          "Could you help me pick out a gift?",
+          "I need to pick out a gift today.",
+          "Let's see if I can pick out a gift.",
+          "When should I pick out a gift?"
+        ],
+        "example": "I can pick out a gift.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 156,
+        "w": "gift",
+        "m": "present",
+        "example": "Did you find a gift?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 157,
+        "w": "scarf",
+        "m": "cloth worn around the neck",
+        "example": "Yes, I bought a scarf.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 158,
+        "w": "handmade",
+        "m": "made without factory machines",
+        "example": "I went to the market and saw a handmade scarf.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 159,
+        "w": "seller",
+        "m": "person offering goods for money",
+        "example": "The seller told me its story.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "I went to a small market today. I saw a green scarf and bought it for my sister. She wore it home."
+  },
+  {
+    "n": 33,
+    "title": "Past simple: questions and negatives",
+    "rule": "Did carries the past tense. Follow did or didn't with a base verb, even for irregular actions.",
+    "a": "Did you catch the train?",
+    "b": "No, I didn't hear my alarm.",
+    "quiz": "Did you catch the train? No, I didn't ____ my alarm.",
+    "good": "hear",
+    "bad": "heard",
+    "read": "I didn't wake up until eight. Did I panic? A little. Then I found a later train and called my manager.",
+    "task": "Explain a missed connection",
+    "words": [
+      {
+        "w": "catch the train",
+        "m": "get on the train in time",
+        "id": 160,
+        "tone": "Neutral",
+        "examples": [
+          "I can catch the train.",
+          "Could you help me catch the train?",
+          "I need to catch the train today.",
+          "Let's see if I can catch the train.",
+          "When should I catch the train?"
+        ],
+        "example": "I can catch the train.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 161,
+        "w": "alarm",
+        "m": "signal to wake up",
+        "example": "No, I didn't hear my alarm.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 162,
+        "w": "wake up",
+        "m": "stop sleeping",
+        "example": "I didn't wake up until eight.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 163,
+        "w": "panic",
+        "m": "suddenly feel great fear",
+        "example": "Did I panic?",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 164,
+        "w": "manager",
+        "m": "person responsible for a team",
+        "example": "Then I found a later train and called my manager.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "I didn't catch the early bus today. I checked the timetable and found another route. Did the delay matter? Luckily, no."
+  },
+  {
+    "n": 34,
+    "title": "Was and were",
+    "rule": "For past states choose was with I, he, she or it. Choose were with you, we and they. Invert to ask.",
+    "a": "Were you nervous on stage?",
+    "b": "Yes, but the lights were so bright I couldn't see anyone.",
+    "quiz": "Were you nervous on stage? Yes, but the lights ____ so bright I couldn't see anyone.",
+    "good": "were",
+    "bad": "was",
+    "read": "The hall was full. My hands were cold and the microphone was too low. After my first line I was calm.",
+    "task": "Describe your first performance",
+    "words": [
+      {
+        "w": "go on stage",
+        "m": "stand before an audience",
+        "id": 165,
+        "tone": "Neutral",
+        "examples": [
+          "I can go on stage.",
+          "Could you help me go on stage?",
+          "I need to go on stage today.",
+          "Let's see if I can go on stage.",
+          "When should I go on stage?"
+        ],
+        "example": "I can go on stage.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 166,
+        "w": "nervous",
+        "m": "worried about what will happen",
+        "example": "Were you nervous on stage?",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 167,
+        "w": "bright",
+        "m": "full of light",
+        "example": "Yes, but the lights were so bright I couldn't see anyone.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 168,
+        "w": "hall",
+        "m": "large room",
+        "example": "The hall was full.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 169,
+        "w": "calm",
+        "m": "relaxed",
+        "example": "After my first line I was calm.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      }
+    ],
+    "model": "I was nervous before my first song. My hands were cold. The audience was friendly, and I was happy by the end."
+  },
+  {
+    "n": 35,
+    "title": "Past continuous",
+    "rule": "Set a past scene with was or were plus ing. Give a point in time inside the action.",
+    "a": "What were you doing at nine?",
+    "b": "I was reading on the balcony.",
+    "quiz": "What were you doing at nine? I ____ on the balcony.",
+    "good": "was reading",
+    "bad": "reading",
+    "read": "At nine the neighbours were playing music. I was trying to finish a book. Even the dog was watching the party below.",
+    "task": "Reconstruct a scene at a specific time",
+    "words": [
+      {
+        "w": "read aloud",
+        "m": "say the written words",
+        "id": 170,
+        "tone": "Neutral",
+        "examples": [
+          "I can read aloud.",
+          "Could you help me read aloud?",
+          "I need to read aloud today.",
+          "Let's see if I can read aloud.",
+          "When should I read aloud?"
+        ],
+        "example": "I can read aloud.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 171,
+        "w": "balcony",
+        "m": "raised platform outside a room",
+        "example": "I was reading on the balcony.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 172,
+        "w": "music",
+        "m": "organised sounds",
+        "example": "At nine the neighbours were playing music.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 173,
+        "w": "finish",
+        "m": "complete",
+        "example": "I was trying to finish a book.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 174,
+        "w": "below",
+        "m": "in a lower place",
+        "example": "Even the dog was watching the party below.",
+        "tone": "Neutral",
+        "pos": "Adverb"
+      }
+    ],
+    "model": "At seven I was reading on the steps. The children were chasing a ball and my father was watering his plants."
+  },
+  {
+    "n": 36,
+    "title": "Past simple versus past continuous",
+    "rule": "Use a continuous background and a simple event that interrupted it. When often introduces the event.",
+    "a": "How did the plate break?",
+    "b": "I was drying it when it slipped.",
+    "quiz": "How did the plate break? I was drying it when it ____.",
+    "good": "slipped",
+    "bad": "was slip",
+    "read": "While I was washing up, a glass fell. My son was playing nearby. I carried him out before I swept the floor.",
+    "task": "Describe a small accident safely",
+    "words": [
+      {
+        "w": "sweep the floor",
+        "m": "clean the ground with a broom",
+        "id": 175,
+        "tone": "Neutral",
+        "examples": [
+          "I can sweep the floor.",
+          "Could you help me sweep the floor?",
+          "I need to sweep the floor today.",
+          "Let's see if I can sweep the floor.",
+          "When should I sweep the floor?"
+        ],
+        "example": "I can sweep the floor.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 176,
+        "w": "plate",
+        "m": "flat dish",
+        "example": "How did the plate break?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 177,
+        "w": "slipped",
+        "m": "slid unexpectedly",
+        "example": "I was drying it when it slipped.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 178,
+        "w": "nearby",
+        "m": "close to the place",
+        "example": "My son was playing nearby.",
+        "tone": "Neutral",
+        "pos": "Adverb"
+      },
+      {
+        "id": 179,
+        "w": "swept",
+        "m": "cleaned with a broom",
+        "example": "I carried him out before I swept the floor.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      }
+    ],
+    "model": "I was carrying two cups when one fell. I moved the dog away and swept up the pieces before anyone came in."
+  },
+  {
+    "n": 37,
+    "title": "Telling a story about yesterday",
+    "rule": "Anchor a story in the past. Use first, then and finally to guide the listener through events.",
+    "a": "What happened yesterday?",
+    "b": "First I lost my wallet. Then someone called me.",
+    "quiz": "What happened yesterday? First I lost my wallet. Then someone ____ me.",
+    "good": "called",
+    "bad": "call",
+    "read": "Yesterday I left my wallet on a bench. A runner found my work card inside and called the office. By evening I had it back.",
+    "task": "Tell a lost and found story",
+    "words": [
+      {
+        "w": "get it back",
+        "m": "recover something lost",
+        "id": 180,
+        "tone": "Neutral",
+        "examples": [
+          "I can get it back.",
+          "Could you help me get it back?",
+          "I need to get it back today.",
+          "Let's see if I can get it back.",
+          "When should I get it back?"
+        ],
+        "example": "I can get it back.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 181,
+        "w": "lost",
+        "m": "could not find",
+        "example": "First I lost my wallet.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 182,
+        "w": "wallet",
+        "m": "small holder for money",
+        "example": "First I lost my wallet.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 183,
+        "w": "runner",
+        "m": "person who runs",
+        "example": "A runner found my work card inside and called the office.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 184,
+        "w": "back",
+        "m": "returned",
+        "example": "By evening I had it back.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "Yesterday I left my keys at the gym. A trainer found them and called me. Finally, I collected them on my way home."
+  },
+  {
+    "n": 38,
+    "title": "Future simple using will",
+    "rule": "Use will plus the base verb for a decision made now. I'll is common in offers.",
+    "a": "These bags are heavy.",
+    "b": "I'll carry the big one.",
+    "quiz": "These bags are heavy. I'll ____ the big one.",
+    "good": "carry",
+    "bad": "to carry",
+    "read": "The lift is broken and a neighbour has two suitcases. I'll take one upstairs. If she needs more help, I'll come back.",
+    "task": "Offer immediate help",
+    "words": [
+      {
+        "w": "carry a suitcase",
+        "m": "move luggage by hand",
+        "id": 185,
+        "tone": "Neutral",
+        "examples": [
+          "I can carry a suitcase.",
+          "Could you help me carry a suitcase?",
+          "I need to carry a suitcase today.",
+          "Let's see if I can carry a suitcase.",
+          "When should I carry a suitcase?"
+        ],
+        "example": "I can carry a suitcase.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 186,
+        "w": "carry",
+        "m": "hold while moving",
+        "example": "I'll carry the big one.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 187,
+        "w": "lift",
+        "m": "machine moving people between floors",
+        "example": "The lift is broken and a neighbour has two suitcases.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 188,
+        "w": "broken",
+        "m": "not working",
+        "example": "The lift is broken and a neighbour has two suitcases.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 189,
+        "w": "suitcases",
+        "m": "travel bags",
+        "example": "The lift is broken and a neighbour has two suitcases.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "I'll help my neighbour carry her bags tonight. If the lift is still broken, I'll make two trips."
+  },
+  {
+    "n": 39,
+    "title": "Future intentions using going to",
+    "rule": "Use be going to plus a base verb for an intention you already have.",
+    "a": "Any plans for the holidays?",
+    "b": "We're going to visit our cousins.",
+    "quiz": "Any plans for the holidays? We're ____ our cousins.",
+    "good": "going to visit",
+    "bad": "going visit",
+    "read": "I'm going to spend a week by the sea. My cousin is going to teach me to swim. We still need to book a room.",
+    "task": "Explain a holiday intention",
+    "words": [
+      {
+        "w": "go on holiday",
+        "m": "travel for a break",
+        "id": 190,
+        "tone": "Neutral",
+        "examples": [
+          "I can go on holiday.",
+          "Could you help me go on holiday?",
+          "I need to go on holiday today.",
+          "Let's see if I can go on holiday.",
+          "When should I go on holiday?"
+        ],
+        "example": "I can go on holiday.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 191,
+        "w": "holidays",
+        "m": "time away from work",
+        "example": "Any plans for the holidays?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 192,
+        "w": "cousins",
+        "m": "children of an aunt or uncle",
+        "example": "We're going to visit our cousins.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 193,
+        "w": "sea",
+        "m": "large area of salt water",
+        "example": "I'm going to spend a week by the sea.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 194,
+        "w": "book",
+        "m": "reserve",
+        "example": "We still need to book a room.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      }
+    ],
+    "model": "I'm going to take a week off in May. I'm going to stay with my aunt and learn to make her favourite soup."
+  },
+  {
+    "n": 40,
+    "title": "Future arrangements and plans",
+    "rule": "Use present continuous with a future time for an arrangement involving a booking or another person.",
+    "a": "Are you free tomorrow?",
+    "b": "I'm meeting my tutor at noon. How about three?",
+    "quiz": "Are you free tomorrow? I'm ____ my tutor at noon. How about three?",
+    "good": "meeting",
+    "bad": "meet",
+    "read": "We're having lunch with a designer tomorrow. She's bringing samples to the café. The train leaves at eleven, so we're meeting early.",
+    "task": "Reschedule a confirmed meeting",
+    "words": [
+      {
+        "w": "move the meeting",
+        "m": "change the meeting time",
+        "id": 195,
+        "tone": "Neutral",
+        "examples": [
+          "I can move the meeting.",
+          "Could you help me move the meeting?",
+          "I need to move the meeting today.",
+          "Let's see if I can move the meeting.",
+          "When should I move the meeting?"
+        ],
+        "example": "I can move the meeting.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 196,
+        "w": "free",
+        "m": "available",
+        "example": "Are you free tomorrow?",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 197,
+        "w": "tutor",
+        "m": "personal teacher",
+        "example": "I'm meeting my tutor at noon.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 198,
+        "w": "designer",
+        "m": "person who plans how things look",
+        "example": "We're having lunch with a designer tomorrow.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 199,
+        "w": "samples",
+        "m": "small examples",
+        "example": "She's bringing samples to the café.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "I'm seeing my dentist tomorrow at ten. Could we have lunch at one instead of noon? I've booked a table nearby."
+  },
+  {
+    "n": 41,
+    "title": "Present perfect: experiences and results",
+    "rule": "Use have or has plus a past participle for experience up to now. Leave out finished dates.",
+    "a": "Have you ever flown alone?",
+    "b": "Yes, I've flown alone twice.",
+    "quiz": "Have you ever flown alone? Yes, I've ____ alone twice.",
+    "good": "flown",
+    "bad": "flew",
+    "read": "I've travelled alone several times. I've learned to pack lightly and keep documents close. My sister has never travelled without family.",
+    "task": "Share an experience and its impact",
+    "words": [
+      {
+        "w": "pack light",
+        "m": "travel with few things",
+        "id": 200,
+        "tone": "Neutral",
+        "examples": [
+          "I can pack light.",
+          "Could you help me pack light?",
+          "I need to pack light today.",
+          "Let's see if I can pack light.",
+          "When should I pack light?"
+        ],
+        "example": "I can pack light.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 201,
+        "w": "flown",
+        "m": "travelled by air",
+        "example": "Have you ever flown alone?",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 202,
+        "w": "alone",
+        "m": "without company",
+        "example": "Have you ever flown alone?",
+        "tone": "Neutral",
+        "pos": "Adverb"
+      },
+      {
+        "id": 203,
+        "w": "twice",
+        "m": "two times",
+        "example": "Yes, I've flown alone twice.",
+        "tone": "Neutral",
+        "pos": "Adverb"
+      },
+      {
+        "id": 204,
+        "w": "documents",
+        "m": "important papers",
+        "example": "I've learned to pack lightly and keep documents close.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "I've travelled by myself twice. I've learned to ask for help when I need it. Now I feel more comfortable in unfamiliar cities."
+  },
+  {
+    "n": 42,
+    "title": "Present perfect versus past simple",
+    "rule": "Use present perfect for an open time frame. Switch to past simple when you name a finished time.",
+    "a": "Have you tried sailing?",
+    "b": "Yes, I tried it last summer.",
+    "quiz": "Have you tried sailing? Yes, I ____ it last summer.",
+    "good": "tried",
+    "bad": "have tried",
+    "read": "I've taken three sailing lessons so far. The first one ended early last May because the wind dropped. Since then I've learned to steer.",
+    "task": "Move from experience to dated detail",
+    "words": [
+      {
+        "w": "give it a try",
+        "m": "attempt something",
+        "id": 205,
+        "tone": "Casual",
+        "examples": [
+          "I can give it a try.",
+          "Could you help me give it a try?",
+          "I need to give it a try today.",
+          "Let's see if I can give it a try.",
+          "When should I give it a try?"
+        ],
+        "example": "I can give it a try.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 206,
+        "w": "sailing",
+        "m": "travelling in a boat powered by wind",
+        "example": "Have you tried sailing?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 207,
+        "w": "summer",
+        "m": "warm season",
+        "example": "Yes, I tried it last summer.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 208,
+        "w": "so far",
+        "m": "up to now",
+        "example": "I've taken three sailing lessons so far.",
+        "tone": "Neutral",
+        "pos": "Adverb"
+      },
+      {
+        "id": 209,
+        "w": "steer",
+        "m": "control direction",
+        "example": "Since then I've learned to steer.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      }
+    ],
+    "model": "I've tried climbing once. I went with my team in April. I was afraid at first, but I made it to the top."
+  },
+  {
+    "n": 43,
+    "title": "Present perfect continuous",
+    "rule": "Use have been plus ing to highlight ongoing effort. Since marks the start and for measures duration.",
+    "a": "How long have you been running?",
+    "b": "I've been training since March.",
+    "quiz": "How long have you been running? I've been training ____ March.",
+    "good": "since",
+    "bad": "for",
+    "read": "We've been preparing for a charity race for six weeks. I've been getting up before dawn since April. The early starts are finally getting easier.",
+    "task": "Report training progress",
+    "words": [
+      {
+        "w": "train for a race",
+        "m": "practise for a competition",
+        "id": 210,
+        "tone": "Neutral",
+        "examples": [
+          "I can train for a race.",
+          "Could you help me train for a race?",
+          "I need to train for a race today.",
+          "Let's see if I can train for a race.",
+          "When should I train for a race?"
+        ],
+        "example": "I can train for a race.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 211,
+        "w": "training",
+        "m": "practising for an event",
+        "example": "I've been training since March.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 212,
+        "w": "charity",
+        "m": "organisation helping others",
+        "example": "We've been preparing for a charity race for six weeks.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 213,
+        "w": "dawn",
+        "m": "first daylight",
+        "example": "I've been getting up before dawn since April.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 214,
+        "w": "easier",
+        "m": "less difficult",
+        "example": "The early starts are finally getting easier.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      }
+    ],
+    "model": "I've been walking for a month. Since last Monday I've been adding five minutes each day. I can already feel a difference."
+  },
+  {
+    "n": 44,
+    "title": "Past perfect and event sequencing",
+    "rule": "Use had plus participle to look back from one past moment to an earlier one. Clear time order can make simple past enough.",
+    "a": "Did you see the opening act?",
+    "b": "No, the band had already left when we arrived.",
+    "quiz": "Did you see the opening act? No, the band had already ____ when we arrived.",
+    "good": "left",
+    "bad": "leave",
+    "read": "By the time we reached the theatre, the doors had closed. We had bought tickets online but forgotten to check the start time. An usher seated us during the interval.",
+    "task": "Explain why you missed an event",
+    "words": [
+      {
+        "w": "arrive on time",
+        "m": "reach a place when expected",
+        "id": 215,
+        "tone": "Neutral",
+        "examples": [
+          "I can arrive on time.",
+          "Could you help me arrive on time?",
+          "I need to arrive on time today.",
+          "Let's see if I can arrive on time.",
+          "When should I arrive on time?"
+        ],
+        "example": "I can arrive on time.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 216,
+        "w": "opening act",
+        "m": "first performance",
+        "example": "Did you see the opening act?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 217,
+        "w": "theatre",
+        "m": "place for live shows",
+        "example": "By the time we reached the theatre, the doors had closed.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 218,
+        "w": "usher",
+        "m": "person who guides visitors",
+        "example": "An usher seated us during the interval.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 219,
+        "w": "interval",
+        "m": "break in a performance",
+        "example": "An usher seated us during the interval.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "By the time I arrived, the talk had started. I had written down the wrong time. I waited for a break before going in."
+  },
+  {
+    "n": 45,
+    "title": "Other useful past and future tense patterns in context",
+    "rule": "Use had been working for duration before a past point. At a future point use will be working for activity, will have finished for completion and will have been working for duration.",
+    "a": "Will the report be ready by Friday?",
+    "b": "Yes, I'll have finished it by Thursday night.",
+    "quiz": "Will the report be ready by Friday? Yes, I'll have ____ it by Thursday night.",
+    "good": "finished",
+    "bad": "finish",
+    "read": "Last June I had been teaching for a year when I changed schools. Next June I'll be leading a team. By then I'll have been teaching for five years and will have trained two assistants.",
+    "task": "Describe a past and future career milestone",
+    "words": [
+      {
+        "w": "finish the report",
+        "m": "complete a written account",
+        "id": 220,
+        "tone": "Neutral",
+        "examples": [
+          "I can finish the report.",
+          "Could you help me finish the report?",
+          "I need to finish the report today.",
+          "Let's see if I can finish the report.",
+          "When should I finish the report?"
+        ],
+        "example": "I can finish the report.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 221,
+        "w": "report",
+        "m": "written account",
+        "example": "Will the report be ready by Friday?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 222,
+        "w": "ready",
+        "m": "finished and available",
+        "example": "Will the report be ready by Friday?",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 223,
+        "w": "leading",
+        "m": "guiding",
+        "example": "Next June I'll be leading a team.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 224,
+        "w": "assistants",
+        "m": "people who help",
+        "example": "By then I'll have been teaching for five years and will have trained two assistants.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "I had been studying for a year when I got my first job. By next spring I'll have completed two projects. I'll be leading a small team then."
+  },
+  {
+    "n": 46,
+    "title": "Can and could: ability and requests",
+    "rule": "Use can for ability and could for a softer request. Both take a base verb without to.",
+    "a": "Could you show me the shortcut?",
+    "b": "Sure, I can share my screen.",
+    "quiz": "Could you ____ me the shortcut? Sure, I can share my screen.",
+    "good": "show",
+    "bad": "shows",
+    "read": "I can edit photos, but I can't resize a whole folder yet. I asked a colleague for a demonstration. Could you record the steps for me too?",
+    "task": "Request a demonstration",
+    "words": [
+      {
+        "w": "share my screen",
+        "m": "show my display to others",
+        "id": 225,
+        "tone": "Neutral",
+        "examples": [
+          "I can share my screen.",
+          "Could you help me share my screen?",
+          "I need to share my screen today.",
+          "Let's see if I can share my screen.",
+          "When should I share my screen?"
+        ],
+        "example": "I can share my screen.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 226,
+        "w": "shortcut",
+        "m": "quicker method",
+        "example": "Could you show me the shortcut?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 227,
+        "w": "screen",
+        "m": "display",
+        "example": "Sure, I can share my screen.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 228,
+        "w": "resize",
+        "m": "change dimensions",
+        "example": "I can edit photos, but I can't resize a whole folder yet.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 229,
+        "w": "demonstration",
+        "m": "example shown in action",
+        "example": "I asked a colleague for a demonstration.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "Could you show me how to share a folder? I can send single files, but I'd like the team to see all the photos together."
+  },
+  {
+    "n": 47,
+    "title": "Should, must and have to",
+    "rule": "Should suggests advice. Must and have to express requirements. Mustn't forbids, while don't have to removes a requirement.",
+    "a": "Is a helmet optional?",
+    "b": "No, you must wear one. Gloves are optional.",
+    "quiz": "Is a helmet optional? No, you ____ one. Gloves are optional.",
+    "good": "must wear",
+    "bad": "must to wear",
+    "read": "Visitors have to sign in at reception. They mustn't enter the workshop alone. They should wear comfortable shoes but don't have to bring tools.",
+    "task": "Explain safety rules and optional equipment",
+    "words": [
+      {
+        "w": "follow the rules",
+        "m": "do what is required",
+        "id": 230,
+        "tone": "Neutral",
+        "examples": [
+          "I can follow the rules.",
+          "Could you help me follow the rules?",
+          "I need to follow the rules today.",
+          "Let's see if I can follow the rules.",
+          "When should I follow the rules?"
+        ],
+        "example": "I can follow the rules.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 231,
+        "w": "helmet",
+        "m": "protective head covering",
+        "example": "Is a helmet optional?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 232,
+        "w": "optional",
+        "m": "not required",
+        "example": "Is a helmet optional?",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 233,
+        "w": "sign in",
+        "m": "record arrival",
+        "example": "Visitors have to sign in at reception.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 234,
+        "w": "tools",
+        "m": "equipment for work",
+        "example": "They should wear comfortable shoes but don't have to bring tools.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "Everyone must wear a helmet here. Visitors have to stay with a guide. You should bring water, but you don't have to bring lunch."
+  },
+  {
+    "n": 48,
+    "title": "May, might and would",
+    "rule": "Use may or might for uncertainty. Would you like offers a choice without pressure.",
+    "a": "Would you like to join us?",
+    "b": "I might come later if work finishes early.",
+    "quiz": "Would you like to join us? I might ____ later if work finishes early.",
+    "good": "come",
+    "bad": "coming",
+    "read": "The picnic may move indoors if it rains. Some guests might arrive after lunch. Would you like me to save you a seat by the window?",
+    "task": "Reply to an invitation without committing",
+    "words": [
+      {
+        "w": "save a seat",
+        "m": "keep a place for someone",
+        "id": 235,
+        "tone": "Neutral",
+        "examples": [
+          "I can save a seat.",
+          "Could you help me save a seat?",
+          "I need to save a seat today.",
+          "Let's see if I can save a seat.",
+          "When should I save a seat?"
+        ],
+        "example": "I can save a seat.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 236,
+        "w": "join",
+        "m": "take part with others",
+        "example": "Would you like to join us?",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 237,
+        "w": "later",
+        "m": "after now",
+        "example": "I might come later if work finishes early.",
+        "tone": "Neutral",
+        "pos": "Adverb"
+      },
+      {
+        "id": 238,
+        "w": "guests",
+        "m": "invited people",
+        "example": "Some guests might arrive after lunch.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 239,
+        "w": "window",
+        "m": "opening with glass",
+        "example": "Would you like me to save you a seat by the window?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "Thanks for inviting me. I might have to work late, so please start without me. Would you like me to bring dessert if I can come?"
+  },
+  {
+    "n": 49,
+    "title": "Comparatives and superlatives",
+    "rule": "Compare two with a comparative plus than. Use the superlative for a whole group. Good becomes better and best.",
+    "a": "Which route should we take?",
+    "b": "The river path is shorter than the road.",
+    "quiz": "Which route should we take? The river path is ____ than the road.",
+    "good": "shorter",
+    "bad": "more shorter",
+    "read": "Of the three routes, the road is the fastest by bike. The river path is safer for children. We chose the longest route because it had the best views.",
+    "task": "Recommend a route for a family",
+    "words": [
+      {
+        "w": "take a shortcut",
+        "m": "use a quicker route",
+        "id": 240,
+        "tone": "Neutral",
+        "examples": [
+          "I can take a shortcut.",
+          "Could you help me take a shortcut?",
+          "I need to take a shortcut today.",
+          "Let's see if I can take a shortcut.",
+          "When should I take a shortcut?"
+        ],
+        "example": "I can take a shortcut.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 241,
+        "w": "route",
+        "m": "way to a place",
+        "example": "Which route should we take?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 242,
+        "w": "path",
+        "m": "track for walking",
+        "example": "The river path is shorter than the road.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 243,
+        "w": "safer",
+        "m": "less dangerous",
+        "example": "The river path is safer for children.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 244,
+        "w": "views",
+        "m": "scenes you can see",
+        "example": "We chose the longest route because it had the best views.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "The canal route is a little longer than the road, but it's quieter. For a family with young children, I think it's the safest choice."
+  },
+  {
+    "n": 50,
+    "title": "Conditional sentences: zero and first conditionals",
+    "rule": "For regular results use present in both clauses. For a likely future result use if plus present, then will plus base verb.",
+    "a": "What if it rains tomorrow?",
+    "b": "If it rains, we'll move inside.",
+    "quiz": "What if it rains tomorrow? If it ____, we'll move inside.",
+    "good": "rains",
+    "bad": "will rain",
+    "read": "If water freezes, it expands. That can damage garden pipes. If the temperature drops tonight, we'll drain the outdoor tap before bed.",
+    "task": "Explain a general risk and a specific precaution",
+    "words": [
+      {
+        "w": "move indoors",
+        "m": "go inside a building",
+        "id": 245,
+        "tone": "Neutral",
+        "examples": [
+          "I can move indoors.",
+          "Could you help me move indoors?",
+          "I need to move indoors today.",
+          "Let's see if I can move indoors.",
+          "When should I move indoors?"
+        ],
+        "example": "I can move indoors.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 246,
+        "w": "freezes",
+        "m": "turns into ice",
+        "example": "If water freezes, it expands.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 247,
+        "w": "expands",
+        "m": "grows larger",
+        "example": "If water freezes, it expands.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 248,
+        "w": "damage",
+        "m": "harm",
+        "example": "That can damage garden pipes.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 249,
+        "w": "drain",
+        "m": "remove liquid from",
+        "example": "If the temperature drops tonight, we'll drain the outdoor tap before bed.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      }
+    ],
+    "model": "If the path gets wet, it becomes slippery. If it rains tonight, we'll put up a warning sign and open the other entrance."
+  },
+  {
+    "n": 51,
+    "title": "Second conditional and hypothetical situations",
+    "rule": "Imagine an unlikely situation with if plus past and would plus base verb. Were is traditional for all subjects here.",
+    "a": "What would you do with a free year?",
+    "b": "If I had a year off, I'd learn pottery.",
+    "quiz": "What would you do with a free year? If I ____ a year off, I'd learn pottery.",
+    "good": "had",
+    "bad": "would have",
+    "read": "If I lived closer to the studio, I would join an evening class. If I were the owner, I'd offer weekend sessions too. That would give commuters a chance to attend.",
+    "task": "Imagine a change to your neighbourhood",
+    "words": [
+      {
+        "w": "take a year off",
+        "m": "spend a year away from work",
+        "id": 250,
+        "tone": "Neutral",
+        "examples": [
+          "I can take a year off.",
+          "Could you help me take a year off?",
+          "I need to take a year off today.",
+          "Let's see if I can take a year off.",
+          "When should I take a year off?"
+        ],
+        "example": "I can take a year off.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 251,
+        "w": "pottery",
+        "m": "objects made from clay",
+        "example": "If I had a year off, I'd learn pottery.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 252,
+        "w": "studio",
+        "m": "room for creative work",
+        "example": "If I lived closer to the studio, I would join an evening class.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 253,
+        "w": "owner",
+        "m": "person who possesses something",
+        "example": "If I were the owner, I'd offer weekend sessions too.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 254,
+        "w": "commuters",
+        "m": "people travelling regularly to work",
+        "example": "That would give commuters a chance to attend.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "If I had more space in my neighbourhood, I'd start a garden. Children could grow herbs and share them with older neighbours."
+  },
+  {
+    "n": 52,
+    "title": "Third conditional and past possibilities",
+    "rule": "Look back at an impossible change with if plus had and participle, then would have plus participle.",
+    "a": "Could we have caught the flight?",
+    "b": "If we'd left earlier, we would have made it.",
+    "quiz": "Could we have caught the flight? If we'd left earlier, we would have ____ it.",
+    "good": "made",
+    "bad": "make",
+    "read": "We trusted an old map and missed the airport exit. If we had checked the route, we could have saved half an hour. We would still have faced a long queue at security.",
+    "task": "Reflect on a missed opportunity",
+    "words": [
+      {
+        "w": "miss a flight",
+        "m": "fail to board a plane in time",
+        "id": 255,
+        "tone": "Neutral",
+        "examples": [
+          "I can miss a flight.",
+          "Could you help me miss a flight?",
+          "I need to miss a flight today.",
+          "Let's see if I can miss a flight.",
+          "When should I miss a flight?"
+        ],
+        "example": "I can miss a flight.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 256,
+        "w": "flight",
+        "m": "journey by air",
+        "example": "Could we have caught the flight?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 257,
+        "w": "exit",
+        "m": "way out",
+        "example": "We trusted an old map and missed the airport exit.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 258,
+        "w": "queue",
+        "m": "line of people",
+        "example": "We would still have faced a long queue at security.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 259,
+        "w": "security",
+        "m": "safety checks",
+        "example": "We would still have faced a long queue at security.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "If I had left home earlier, I would have caught my train. I could have met the team before the talk. Next time I'll leave a wider margin."
+  },
+  {
+    "n": 53,
+    "title": "Active voice and passive voice",
+    "rule": "Lead with the doer in active voice. To focus on a result use be plus participle. Only verbs with an object normally allow this change.",
+    "a": "Who fixed the lift?",
+    "b": "It was repaired by a local engineer.",
+    "quiz": "Who fixed the lift? It was ____ by a local engineer.",
+    "good": "repaired",
+    "bad": "repair",
+    "read": "A storm damaged the school roof. The classrooms were closed for two days while a team replaced loose tiles. Lessons were held in the library so pupils could keep studying.",
+    "task": "Report repairs with and without naming the team",
+    "words": [
+      {
+        "w": "fix the roof",
+        "m": "repair the top of a building",
+        "id": 260,
+        "tone": "Neutral",
+        "examples": [
+          "I can fix the roof.",
+          "Could you help me fix the roof?",
+          "I need to fix the roof today.",
+          "Let's see if I can fix the roof.",
+          "When should I fix the roof?"
+        ],
+        "example": "I can fix the roof.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 261,
+        "w": "engineer",
+        "m": "specialist who solves technical problems",
+        "example": "It was repaired by a local engineer.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 262,
+        "w": "roof",
+        "m": "top covering of a building",
+        "example": "A storm damaged the school roof.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 263,
+        "w": "tiles",
+        "m": "flat pieces covering a surface",
+        "example": "The classrooms were closed for two days while a team replaced loose tiles.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 264,
+        "w": "pupils",
+        "m": "school students",
+        "example": "Lessons were held in the library so pupils could keep studying.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "A local team repaired our gate on Monday. The lock was replaced and two new keys were issued. The entrance is now safe to use."
+  },
+  {
+    "n": 54,
+    "title": "Direct speech and reported speech",
+    "rule": "Quote exact words inside quotation marks. In a later report adjust pronouns and often shift tense back. Tell needs a listener.",
+    "a": "What did Nina say yesterday?",
+    "b": "She told me she was tired.",
+    "quiz": "What did Nina say yesterday? She ____ me she was tired.",
+    "good": "told",
+    "bad": "said",
+    "read": "“I'm leaving early,” Dan said on Monday. Later I told the team he was leaving early that day. I kept his reason private because he hadn't agreed to share it.",
+    "task": "Pass on a colleague's message accurately",
+    "words": [
+      {
+        "w": "pass on a message",
+        "m": "tell someone what another person said",
+        "id": 265,
+        "tone": "Neutral",
+        "examples": [
+          "I can pass on a message.",
+          "Could you help me pass on a message?",
+          "I need to pass on a message today.",
+          "Let's see if I can pass on a message.",
+          "When should I pass on a message?"
+        ],
+        "example": "I can pass on a message.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 266,
+        "w": "early",
+        "m": "before the expected time",
+        "example": "“I'm leaving early,” Dan said on Monday.",
+        "tone": "Neutral",
+        "pos": "Adverb"
+      },
+      {
+        "id": 267,
+        "w": "reason",
+        "m": "explanation for an action",
+        "example": "I kept his reason private because he hadn't agreed to share it.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 268,
+        "w": "private",
+        "m": "not for others",
+        "example": "I kept his reason private because he hadn't agreed to share it.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 269,
+        "w": "agreed",
+        "m": "gave permission",
+        "example": "I kept his reason private because he hadn't agreed to share it.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      }
+    ],
+    "model": "“I need another day,” Priya said. I told the client that Priya needed another day and asked whether Friday would still work."
+  },
+  {
+    "n": 55,
+    "title": "Gerunds and infinitives",
+    "rule": "Enjoy and avoid take ing forms. Decide and plan take to plus verb. Learn each verb with its partner.",
+    "a": "Do you enjoy cooking?",
+    "b": "Yes, and I've decided to learn to bake.",
+    "quiz": "Do you enjoy cooking? Yes, and I've decided ____ to bake.",
+    "good": "to learn",
+    "bad": "learning",
+    "read": "I avoided speaking in groups until I joined a theatre club. I enjoyed reading scripts aloud and decided to try a small part. Now I practise breathing before every show.",
+    "task": "Describe a hobby you decided to try",
+    "words": [
+      {
+        "w": "take up a hobby",
+        "m": "start a leisure activity",
+        "id": 270,
+        "tone": "Neutral",
+        "examples": [
+          "I can take up a hobby.",
+          "Could you help me take up a hobby?",
+          "I need to take up a hobby today.",
+          "Let's see if I can take up a hobby.",
+          "When should I take up a hobby?"
+        ],
+        "example": "I can take up a hobby.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 271,
+        "w": "bake",
+        "m": "cook in an oven",
+        "example": "Yes, and I've decided to learn to bake.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 272,
+        "w": "avoided",
+        "m": "kept away from",
+        "example": "I avoided speaking in groups until I joined a theatre club.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 273,
+        "w": "scripts",
+        "m": "written lines for performers",
+        "example": "I enjoyed reading scripts aloud and decided to try a small part.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 274,
+        "w": "part",
+        "m": "role in a play",
+        "example": "I enjoyed reading scripts aloud and decided to try a small part.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "I decided to learn guitar after watching a friend perform. I enjoy practising familiar songs, but I avoid playing too late because the walls are thin."
+  },
+  {
+    "n": 56,
+    "title": "Relative clauses: who, which and that",
+    "rule": "Attach identifying details with who for people or which for things. That works for either in defining clauses. Avoid repeating the subject.",
+    "a": "Which guide helped you?",
+    "b": "The one who speaks Spanish.",
+    "quiz": "Which guide helped you? The one who ____ Spanish.",
+    "good": "speaks",
+    "bad": "she speaks",
+    "read": "The guide who met us at the station gave us a map that showed quiet streets. The map, which was drawn by hand, also marked places where we could refill our bottles.",
+    "task": "Identify someone or something without a name",
+    "words": [
+      {
+        "w": "refill a bottle",
+        "m": "put more liquid in a container",
+        "id": 275,
+        "tone": "Neutral",
+        "examples": [
+          "I can refill a bottle.",
+          "Could you help me refill a bottle?",
+          "I need to refill a bottle today.",
+          "Let's see if I can refill a bottle.",
+          "When should I refill a bottle?"
+        ],
+        "example": "I can refill a bottle.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 276,
+        "w": "guide",
+        "m": "person showing the way",
+        "example": "Which guide helped you?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 277,
+        "w": "station",
+        "m": "place to board a train",
+        "example": "The guide who met us at the station gave us a map that showed quiet streets.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 278,
+        "w": "map",
+        "m": "drawing of an area",
+        "example": "The guide who met us at the station gave us a map that showed quiet streets.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 279,
+        "w": "refill",
+        "m": "fill again",
+        "example": "The map, which was drawn by hand, also marked places where we could refill our bottles.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      }
+    ],
+    "model": "The person who helped us wore a yellow jacket. She found a bus that stopped near our hotel and gave us a map of the area."
+  },
+  {
+    "n": 57,
+    "title": "Common phrasal verbs and collocations",
+    "rule": "Learn words in groups like make a decision and put off a meeting. Place a pronoun between the parts of a separable verb.",
+    "a": "Can we put off the call?",
+    "b": "Yes, let's put it off until Friday.",
+    "quiz": "Can we put off the call? Yes, let's ____ until Friday.",
+    "good": "put it off",
+    "bad": "put off it",
+    "read": "We ran out of time before we could make a decision. Our lead set up a shorter call and asked us to look over the figures first. We worked it out in ten minutes.",
+    "task": "Negotiate a delay and agree on a next step",
+    "words": [
+      {
+        "w": "make a decision",
+        "m": "choose what to do",
+        "id": 280,
+        "tone": "Neutral",
+        "examples": [
+          "I can make a decision.",
+          "Could you help me make a decision?",
+          "I need to make a decision today.",
+          "Let's see if I can make a decision.",
+          "When should I make a decision?"
+        ],
+        "example": "I can make a decision.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 281,
+        "w": "put off",
+        "m": "delay",
+        "example": "Can we put off the call?",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 282,
+        "w": "ran out of",
+        "m": "used all of",
+        "example": "We ran out of time before we could make a decision.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 283,
+        "w": "set up",
+        "m": "arranged",
+        "example": "Our lead set up a shorter call and asked us to look over the figures first.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 284,
+        "w": "look over",
+        "m": "review",
+        "example": "Our lead set up a shorter call and asked us to look over the figures first.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      }
+    ],
+    "model": "We need to put off the review until Monday. Please look over the draft before then so we can make a decision in one call."
+  },
+  {
+    "n": 58,
+    "title": "Natural contractions, connected speech and rhythm",
+    "rule": "An apostrophe marks omitted letters. Link final consonants to following vowels. Stress new information while small words stay light.",
+    "a": "Is the room still available?",
+    "b": "It's open. I'll book it now.",
+    "quiz": "Is the room still available? ____ open. I'll book it now.",
+    "good": "It's",
+    "bad": "Its",
+    "read": "I've got a room for our meeting, but it's on another floor. We'll meet at eight by the lift. If you're running late, just send a message and we'll leave the door open.",
+    "task": "Record a relaxed voice message",
+    "words": [
+      {
+        "w": "leave a message",
+        "m": "record a note for later",
+        "id": 285,
+        "tone": "Neutral",
+        "examples": [
+          "I can leave a message.",
+          "Could you help me leave a message?",
+          "I need to leave a message today.",
+          "Let's see if I can leave a message.",
+          "When should I leave a message?"
+        ],
+        "example": "I can leave a message.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 286,
+        "w": "available",
+        "m": "free to use",
+        "example": "Is the room still available?",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 287,
+        "w": "floor",
+        "m": "level of a building",
+        "example": "I've got a room for our meeting, but it's on another floor.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 288,
+        "w": "running late",
+        "m": "behind schedule",
+        "example": "If you're running late, just send a message and we'll leave the door open.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 289,
+        "w": "send",
+        "m": "deliver a message",
+        "example": "If you're running late, just send a message and we'll leave the door open.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      }
+    ],
+    "model": "Hi, it's Lina. I've found your bag and I'll leave it at reception. You can pick it up after five. Give me a call if you're running late."
+  },
+  {
+    "n": 59,
+    "title": "Thinking in English without word-for-word translation",
+    "rule": "Start with what you see. Use there's for one thing and there are for several. Add one observation at a time.",
+    "a": "What can you see outside?",
+    "b": "There are two cyclists waiting at the light.",
+    "quiz": "What can you see outside? There ____ two cyclists waiting at the light.",
+    "good": "are",
+    "bad": "is",
+    "read": "A delivery rider stops by my window. I don't know the name of the box on his bike, so I describe it as a bag that keeps food warm. The image helps me keep talking.",
+    "task": "Describe a street without translating",
+    "words": [
+      {
+        "w": "describe the scene",
+        "m": "say what is happening nearby",
+        "id": 290,
+        "tone": "Neutral",
+        "examples": [
+          "I can describe the scene.",
+          "Could you help me describe the scene?",
+          "I need to describe the scene today.",
+          "Let's see if I can describe the scene.",
+          "When should I describe the scene?"
+        ],
+        "example": "I can describe the scene.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 291,
+        "w": "cyclists",
+        "m": "people riding bikes",
+        "example": "There are two cyclists waiting at the light.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 292,
+        "w": "delivery",
+        "m": "bringing goods to someone",
+        "example": "A delivery rider stops by my window.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 293,
+        "w": "warm",
+        "m": "slightly hot",
+        "example": "I don't know the name of the box on his bike, so I describe it as a bag that keeps food warm.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 294,
+        "w": "image",
+        "m": "mental picture",
+        "example": "The image helps me keep talking.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "There's a cart by the road. A man is pouring a hot drink into paper cups. Two people are waiting under a tree and talking quietly."
+  },
+  {
+    "n": 60,
+    "title": "Natural conversation assessment and targeted revision",
+    "rule": "Check the time marker before choosing a verb. Add a reason and return the question to keep the exchange moving.",
+    "a": "How has your month been?",
+    "b": "Busy! I've started a course. How about you?",
+    "quiz": "How has your month been? Busy! I've ____ a course. How about you?",
+    "good": "started",
+    "bad": "start",
+    "read": "This month I've joined a conversation group. At first I prepared every answer, but yesterday I tried speaking from three notes. I paused more often and listened closely enough to ask a useful follow-up.",
+    "task": "Discuss recent progress and ask about someone else's",
+    "words": [
+      {
+        "w": "join a group",
+        "m": "become a member",
+        "id": 295,
+        "tone": "Neutral",
+        "examples": [
+          "I can join a group.",
+          "Could you help me join a group?",
+          "I need to join a group today.",
+          "Let's see if I can join a group.",
+          "When should I join a group?"
+        ],
+        "example": "I can join a group.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 296,
+        "w": "Busy",
+        "m": "having much to do",
+        "example": "Busy!",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 297,
+        "w": "joined",
+        "m": "became part of",
+        "example": "This month I've joined a conversation group.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 298,
+        "w": "paused",
+        "m": "stopped briefly",
+        "example": "I paused more often and listened closely enough to ask a useful follow-up.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 299,
+        "w": "follow-up",
+        "m": "further question",
+        "example": "I paused more often and listened closely enough to ask a useful follow-up.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "I've been practising questions this month. Yesterday I asked a visitor about her journey and learned a new phrase. What have you tried recently?"
+  },
+  {
+    "n": 61,
+    "title": "Starting and maintaining conversations",
+    "rule": "Open with shared context and a question that invites a story. Use present perfect for experience at an ongoing event.",
+    "a": "How are you finding the workshop?",
+    "b": "Pretty useful. Have you met the speaker yet? I've been hoping to say hello.",
+    "quiz": "How are you finding the workshop? Pretty useful. ____ you met the speaker yet? I've been hoping to say hello.",
+    "good": "Have",
+    "bad": "Did",
+    "read": "At a crowded workshop I noticed a visitor studying the same poster as me. I asked which session she had enjoyed most. She mentioned a design talk, so I shared one thing I'd learned and asked about her work. We exchanged details before lunch.",
+    "task": "Start a conversation at a workshop",
+    "words": [
+      {
+        "w": "break the ice",
+        "m": "help people start talking",
+        "id": 300,
+        "tone": "Casual",
+        "examples": [
+          "I can break the ice.",
+          "Could you help me break the ice?",
+          "I need to break the ice today.",
+          "Let's see if I can break the ice.",
+          "When should I break the ice?"
+        ],
+        "example": "I can break the ice.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 301,
+        "w": "workshop",
+        "m": "practical class",
+        "example": "How are you finding the workshop?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 302,
+        "w": "crowded",
+        "m": "full of people",
+        "example": "At a crowded workshop I noticed a visitor studying the same poster as me.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 303,
+        "w": "session",
+        "m": "period of activity",
+        "example": "I asked which session she had enjoyed most.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 304,
+        "w": "exchanged",
+        "m": "gave to each other",
+        "example": "We exchanged details before lunch.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      }
+    ],
+    "model": "Hi, I noticed you chose the writing workshop too. I liked the exercise on opening lines. Which part did you find most useful?"
+  },
+  {
+    "n": 62,
+    "title": "Asking follow-up questions naturally",
+    "rule": "Echo one detail and ask an open question. In an indirect question after tell me, keep statement order.",
+    "a": "I've just moved to Pune.",
+    "b": "Really? Could you tell me what brought you here? Was it work?",
+    "quiz": "I've just moved to Pune. Really? Could you tell me what ____ here? Was it work?",
+    "good": "brought you",
+    "bad": "did bring you",
+    "read": "A colleague said she had moved for a new role. Instead of moving straight to my own story, I asked what had surprised her about the city. She described the morning markets. That detail gave us a natural way to talk about food.",
+    "task": "Follow up on a move without changing the subject",
+    "words": [
+      {
+        "w": "ask a follow-up question",
+        "m": "request more detail about an answer",
+        "id": 305,
+        "tone": "Neutral",
+        "examples": [
+          "I can ask a follow-up question.",
+          "Could you help me ask a follow-up question?",
+          "I need to ask a follow-up question today.",
+          "Let's see if I can ask a follow-up question.",
+          "When should I ask a follow-up question?"
+        ],
+        "example": "I can ask a follow-up question.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 306,
+        "w": "moved",
+        "m": "changed homes",
+        "example": "I've just moved to Pune.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 307,
+        "w": "role",
+        "m": "job or responsibility",
+        "example": "A colleague said she had moved for a new role.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 308,
+        "w": "surprised",
+        "m": "caused unexpected feelings",
+        "example": "Instead of moving straight to my own story, I asked what had surprised her about the city.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 309,
+        "w": "detail",
+        "m": "small piece of information",
+        "example": "That detail gave us a natural way to talk about food.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "You mentioned moving here for work. What surprised you most about the city? I'm still looking for a quiet place to read, so I'd love a recommendation."
+  },
+  {
+    "n": 63,
+    "title": "Expressing feelings and emotions",
+    "rule": "Use an ed adjective for the person feeling something and an ing adjective for its cause. Name the cause without assigning blame.",
+    "a": "How did the delay feel?",
+    "b": "I felt frustrated because nobody explained it. I'm relieved now.",
+    "quiz": "How did the delay feel? I felt ____ because nobody explained it. I'm relieved now.",
+    "good": "frustrated",
+    "bad": "frustrating",
+    "read": "When the results were delayed, I felt anxious. I nearly sent an angry message, then realised I was worried about missing a deadline. I explained that concern and asked for an estimate. A short reply helped me relax even though the results were still pending.",
+    "task": "Express a feeling, its cause and a need",
+    "words": [
+      {
+        "w": "express concern",
+        "m": "say what worries me",
+        "id": 310,
+        "tone": "Neutral",
+        "examples": [
+          "I can express concern.",
+          "Could you help me express concern?",
+          "I need to express concern today.",
+          "Let's see if I can express concern.",
+          "When should I express concern?"
+        ],
+        "example": "I can express concern.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 311,
+        "w": "delay",
+        "m": "longer wait than expected",
+        "example": "How did the delay feel?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 312,
+        "w": "relieved",
+        "m": "no longer worried",
+        "example": "I'm relieved now.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 313,
+        "w": "anxious",
+        "m": "worried",
+        "example": "When the results were delayed, I felt anxious.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 314,
+        "w": "estimate",
+        "m": "approximate calculation",
+        "example": "I explained that concern and asked for an estimate.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "I felt worried when the meeting ended without a decision. We have only two days left. Could we agree on a time to settle this tomorrow?"
+  },
+  {
+    "n": 64,
+    "title": "Describing people, places and experiences",
+    "rule": "Use a specific noun and one sensory detail. Follow a linking verb like smell with an adjective when describing the subject.",
+    "a": "What was the village like?",
+    "b": "The air smelled fresh after the rain. You could hear bells across the valley.",
+    "quiz": "What was the village like? The air smelled ____ after the rain. You could hear bells across the valley.",
+    "good": "fresh",
+    "bad": "freshly",
+    "read": "Our host was a soft-spoken baker who knew everyone by name. His shop smelled warm and sweet. Each morning a queue formed before sunrise, and he handed the first loaf to a neighbour who could no longer stand for long. That gesture stayed with me.",
+    "task": "Describe a memorable person through a place",
+    "words": [
+      {
+        "w": "paint a picture",
+        "m": "describe something vividly",
+        "id": 315,
+        "tone": "Neutral",
+        "examples": [
+          "I can paint a picture.",
+          "Could you help me paint a picture?",
+          "I need to paint a picture today.",
+          "Let's see if I can paint a picture.",
+          "When should I paint a picture?"
+        ],
+        "example": "I can paint a picture.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 316,
+        "w": "village",
+        "m": "small community",
+        "example": "What was the village like?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 317,
+        "w": "valley",
+        "m": "low land between hills",
+        "example": "You could hear bells across the valley.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 318,
+        "w": "loaf",
+        "m": "whole piece of baked bread",
+        "example": "Each morning a queue formed before sunrise, and he handed the first loaf to a neighbour who could no longer stand for long.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 319,
+        "w": "gesture",
+        "m": "action expressing a feeling",
+        "example": "That gesture stayed with me.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "My uncle runs a tiny flower shop beside the station. The room smells of wet leaves. He remembers what each customer likes, even after months away."
+  },
+  {
+    "n": 65,
+    "title": "Expressing opinions with reasons and examples",
+    "rule": "State your view, give a reason with because and support it with a concrete case. Use because of before a noun phrase.",
+    "a": "Should we keep flexible hours?",
+    "b": "I think so because they help parents. For example, I can collect my son after school.",
+    "quiz": "Should we keep flexible hours? I think so ____ they help parents. For example, I can collect my son after school.",
+    "good": "because",
+    "bad": "because of",
+    "read": "I favour keeping the library open later twice a week. Many students work until six. During the exam period, every evening seat was taken by seven. A short trial would show whether the extra staffing cost is worthwhile outside exam season too.",
+    "task": "Defend a local change with evidence",
+    "words": [
+      {
+        "w": "back up a claim",
+        "m": "give evidence for a statement",
+        "id": 320,
+        "tone": "Neutral",
+        "examples": [
+          "I can back up a claim.",
+          "Could you help me back up a claim?",
+          "I need to back up a claim today.",
+          "Let's see if I can back up a claim.",
+          "When should I back up a claim?"
+        ],
+        "example": "I can back up a claim.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 321,
+        "w": "flexible",
+        "m": "able to change",
+        "example": "Should we keep flexible hours?",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 322,
+        "w": "trial",
+        "m": "short test",
+        "example": "A short trial would show whether the extra staffing cost is worthwhile outside exam season too.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 323,
+        "w": "staffing",
+        "m": "providing workers",
+        "example": "A short trial would show whether the extra staffing cost is worthwhile outside exam season too.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 324,
+        "w": "worthwhile",
+        "m": "valuable enough for the effort",
+        "example": "A short trial would show whether the extra staffing cost is worthwhile outside exam season too.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      }
+    ],
+    "model": "I think our park needs more benches because older visitors need places to rest. Yesterday two people had to sit on a low wall near the gate."
+  },
+  {
+    "n": 66,
+    "title": "Agreeing and disagreeing politely",
+    "rule": "Acknowledge a shared aim before raising a concern. Agree is a verb and takes with before a person.",
+    "a": "Let's launch on Monday.",
+    "b": "I agree with the goal, but I'm worried about testing. Could we start with a small group?",
+    "quiz": "Let's launch on Monday. I ____ with the goal, but I'm worried about testing. Could we start with a small group?",
+    "good": "agree",
+    "bad": "am agree",
+    "read": "Our team wanted to replace every paper form at once. I supported the aim but raised a concern about visitors without phones. A colleague suggested keeping a staffed desk during the first month. That compromise gave us a way to measure demand.",
+    "task": "Disagree with a rollout date politely",
+    "words": [
+      {
+        "w": "raise a concern",
+        "m": "mention a possible problem",
+        "id": 325,
+        "tone": "Neutral",
+        "examples": [
+          "I can raise a concern.",
+          "Could you help me raise a concern?",
+          "I need to raise a concern today.",
+          "Let's see if I can raise a concern.",
+          "When should I raise a concern?"
+        ],
+        "example": "I can raise a concern.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 326,
+        "w": "launch",
+        "m": "release to users",
+        "example": "Let's launch on Monday.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 327,
+        "w": "aim",
+        "m": "goal",
+        "example": "I supported the aim but raised a concern about visitors without phones.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 328,
+        "w": "compromise",
+        "m": "agreement through concessions",
+        "example": "That compromise gave us a way to measure demand.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 329,
+        "w": "demand",
+        "m": "need for a service",
+        "example": "That compromise gave us a way to measure demand.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "I agree that we should move quickly. I'm concerned that one day won't leave enough time for testing. Could we release to a smaller group first?"
+  },
+  {
+    "n": 67,
+    "title": "Asking for clarification and confirming understanding",
+    "rule": "Use an embedded question after clarify and repeat the key detail in a direct confirmation.",
+    "a": "Please send the draft by Friday.",
+    "b": "Could you clarify which version you need? The short one, right?",
+    "quiz": "Please send the draft by Friday. Could you clarify ____? The short one, right?",
+    "good": "which version you need",
+    "bad": "which version do you need",
+    "read": "The client asked for the latest figures. I almost sent a full spreadsheet, then checked whether she meant the monthly totals or the raw data. She needed only three numbers for a slide. A brief question saved us both time.",
+    "task": "Confirm scope and deadline",
+    "words": [
+      {
+        "w": "double-check the details",
+        "m": "verify the facts again",
+        "id": 330,
+        "tone": "Neutral",
+        "examples": [
+          "I can double-check the details.",
+          "Could you help me double-check the details?",
+          "I need to double-check the details today.",
+          "Let's see if I can double-check the details.",
+          "When should I double-check the details?"
+        ],
+        "example": "I can double-check the details.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 331,
+        "w": "draft",
+        "m": "early version",
+        "example": "Please send the draft by Friday.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 332,
+        "w": "clarify",
+        "m": "make clear",
+        "example": "Could you clarify which version you need?",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 333,
+        "w": "figures",
+        "m": "numbers",
+        "example": "The client asked for the latest figures.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 334,
+        "w": "raw data",
+        "m": "unprocessed information",
+        "example": "I almost sent a full spreadsheet, then checked whether she meant the monthly totals or the raw data.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "Could you clarify which figures you need for Friday? My understanding is that you want the weekly totals without individual names. Please confirm before I send them."
+  },
+  {
+    "n": 68,
+    "title": "Asking for help and making polite requests",
+    "rule": "Would you mind takes an ing form. Include a specific action and a realistic time. No can mean willingness in response.",
+    "a": "What can I do to help?",
+    "b": "Would you mind checking this chart before lunch? I'm unsure about the labels.",
+    "quiz": "What can I do to help? Would you mind ____ this chart before lunch? I'm unsure about the labels.",
+    "good": "checking",
+    "bad": "check",
+    "read": "I needed a second pair of eyes on a report. My first message just said I needed help. I revised it to name the two pages, explain the concern and ask whether ten minutes before lunch would work. My colleague agreed.",
+    "task": "Ask a busy colleague for specific help",
+    "words": [
+      {
+        "w": "ask for a favour",
+        "m": "request personal help",
+        "id": 335,
+        "tone": "Neutral",
+        "examples": [
+          "I can ask for a favour.",
+          "Could you help me ask for a favour?",
+          "I need to ask for a favour today.",
+          "Let's see if I can ask for a favour.",
+          "When should I ask for a favour?"
+        ],
+        "example": "I can ask for a favour.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 336,
+        "w": "chart",
+        "m": "visual display of information",
+        "example": "Would you mind checking this chart before lunch?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 337,
+        "w": "labels",
+        "m": "names on a diagram",
+        "example": "I'm unsure about the labels.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 338,
+        "w": "second pair of eyes",
+        "m": "another person to check",
+        "example": "I needed a second pair of eyes on a report.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 339,
+        "w": "revised",
+        "m": "changed to improve",
+        "example": "I revised it to name the two pages, explain the concern and ask whether ten minutes before lunch would work.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      }
+    ],
+    "model": "Would you mind reading the first page before three? I want to check whether the opening makes sense to someone outside the project. A short comment would help."
+  },
+  {
+    "n": 69,
+    "title": "Giving suggestions and advice",
+    "rule": "Suggest takes an ing form or a clause. Offer a choice to let the listener decide.",
+    "a": "I freeze during calls.",
+    "b": "I'd suggest practising the first line. You could also keep two key words nearby.",
+    "quiz": "I freeze during calls. I'd suggest ____ the first line. You could also keep two key words nearby.",
+    "good": "practising",
+    "bad": "to practise",
+    "read": "A friend wanted to improve her listening but had little time. I suggested using one short clip on the bus. She could listen once for the topic and again for details. After a week she chose longer clips herself.",
+    "task": "Give two manageable suggestions",
+    "words": [
+      {
+        "w": "offer advice",
+        "m": "suggest what someone could do",
+        "id": 340,
+        "tone": "Neutral",
+        "examples": [
+          "I can offer advice.",
+          "Could you help me offer advice?",
+          "I need to offer advice today.",
+          "Let's see if I can offer advice.",
+          "When should I offer advice?"
+        ],
+        "example": "I can offer advice.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 341,
+        "w": "freeze",
+        "m": "become unable to respond",
+        "example": "I freeze during calls.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 342,
+        "w": "clip",
+        "m": "short recording",
+        "example": "I suggested using one short clip on the bus.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 343,
+        "w": "details",
+        "m": "specific facts",
+        "example": "She could listen once for the topic and again for details.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 344,
+        "w": "longer",
+        "m": "lasting more time",
+        "example": "After a week she chose longer clips herself.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      }
+    ],
+    "model": "I'd suggest recording just the first minute of your talk. You could also try it with one friend. Choose whichever feels easier and build from there."
+  },
+  {
+    "n": 70,
+    "title": "Explaining problems and proposing solutions",
+    "rule": "Separate observation from cause. Use might for a hypothesis and propose a test with if.",
+    "a": "Why are orders delayed?",
+    "b": "The queue might be full. If we pause imports, we can check whether it clears.",
+    "quiz": "Why are orders delayed? The queue might ____ full. If we pause imports, we can check whether it clears.",
+    "good": "be",
+    "bad": "is",
+    "read": "Orders arrived twice after a network interruption. The logs showed repeated requests but gave no clear cause. We proposed adding a unique order number so the system could recognise a retry. Before changing production, we tested the idea on sample orders.",
+    "task": "Explain a problem, possible cause and test",
+    "words": [
+      {
+        "w": "test a theory",
+        "m": "check a possible explanation",
+        "id": 345,
+        "tone": "Neutral",
+        "examples": [
+          "I can test a theory.",
+          "Could you help me test a theory?",
+          "I need to test a theory today.",
+          "Let's see if I can test a theory.",
+          "When should I test a theory?"
+        ],
+        "example": "I can test a theory.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 346,
+        "w": "orders",
+        "m": "requests for goods",
+        "example": "Why are orders delayed?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 347,
+        "w": "imports",
+        "m": "incoming data",
+        "example": "If we pause imports, we can check whether it clears.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 348,
+        "w": "interruption",
+        "m": "temporary break",
+        "example": "Orders arrived twice after a network interruption.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 349,
+        "w": "unique",
+        "m": "different from all others",
+        "example": "We proposed adding a unique order number so the system could recognise a retry.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      }
+    ],
+    "model": "The search page is slow after lunch. More people may be using it then. Let's compare response times before and after noon before we change anything."
+  },
+  {
+    "n": 71,
+    "title": "Storytelling using beginning, middle and ending",
+    "rule": "Set a scene, introduce a turning point with when and close with a result. Keep the main timeline consistent.",
+    "a": "How did you end up teaching?",
+    "b": "I was helping a friend when I realised I enjoyed it. A month later I joined a school.",
+    "quiz": "How did you end up teaching? I was helping a friend when I ____ I enjoyed it. A month later I joined a school.",
+    "good": "realised",
+    "bad": "realise",
+    "read": "At my first community class, only one learner arrived. I nearly cancelled, but she asked if we could practise a job interview. We spent an hour on her introduction. The next week she returned with three friends and news of a second interview.",
+    "task": "Tell a story with a turning point",
+    "words": [
+      {
+        "w": "tell a story",
+        "m": "describe events in order",
+        "id": 350,
+        "tone": "Neutral",
+        "examples": [
+          "I can tell a story.",
+          "Could you help me tell a story?",
+          "I need to tell a story today.",
+          "Let's see if I can tell a story.",
+          "When should I tell a story?"
+        ],
+        "example": "I can tell a story.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 351,
+        "w": "realised",
+        "m": "became aware",
+        "example": "I was helping a friend when I realised I enjoyed it.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 352,
+        "w": "cancelled",
+        "m": "called off",
+        "example": "I nearly cancelled, but she asked if we could practise a job interview.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 353,
+        "w": "interview",
+        "m": "formal question session",
+        "example": "I nearly cancelled, but she asked if we could practise a job interview.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 354,
+        "w": "returned",
+        "m": "came back",
+        "example": "The next week she returned with three friends and news of a second interview.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      }
+    ],
+    "model": "On my first day I walked into the wrong class. When the teacher asked me to sing, I realised my mistake. She showed me the right room, and we both laughed."
+  },
+  {
+    "n": 72,
+    "title": "Speaking without excessive fillers and repetition",
+    "rule": "Replace repeated fillers with a pause at a clause boundary. Use one signpost to introduce your main point.",
+    "a": "What's your main concern?",
+    "b": "The delay affects everyone. We need a new date before we invite guests.",
+    "quiz": "What's your main concern? ____ affects everyone. We need a new date before we invite guests.",
+    "good": "The delay",
+    "bad": "The delay it",
+    "read": "I counted nine uses of basically in one minute of my recording. On the next attempt I paused after each main idea and replaced two vague phrases with numbers. The answer was shorter, and my partner could repeat the main point accurately.",
+    "task": "Give the same update twice with fewer fillers",
+    "words": [
+      {
+        "w": "get to the point",
+        "m": "say the important part directly",
+        "id": 355,
+        "tone": "Neutral",
+        "examples": [
+          "I can get to the point.",
+          "Could you help me get to the point?",
+          "I need to get to the point today.",
+          "Let's see if I can get to the point.",
+          "When should I get to the point?"
+        ],
+        "example": "I can get to the point.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 356,
+        "w": "affects",
+        "m": "has an effect on",
+        "example": "The delay affects everyone.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 357,
+        "w": "basically",
+        "m": "in simple terms",
+        "example": "I counted nine uses of basically in one minute of my recording.",
+        "tone": "Neutral",
+        "pos": "Adverb"
+      },
+      {
+        "id": 358,
+        "w": "vague",
+        "m": "unclear",
+        "example": "On the next attempt I paused after each main idea and replaced two vague phrases with numbers.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 359,
+        "w": "accurately",
+        "m": "correctly",
+        "example": "The answer was shorter, and my partner could repeat the main point accurately.",
+        "tone": "Neutral",
+        "pos": "Adverb"
+      }
+    ],
+    "model": "We need one more day. Two tests failed this morning. I'll send the results tomorrow before lunch and confirm the new date."
+  },
+  {
+    "n": 73,
+    "title": "Organising thoughts before speaking",
+    "rule": "Plan a subject and verb for each point. Parallel actions make a list easy to follow.",
+    "a": "What's the plan for today?",
+    "b": "We'll test the form, fix errors and publish the update. Then we'll watch for reports.",
+    "quiz": "What's the plan for today? We'll test the form, ____ errors and publish the update. Then we'll watch for reports.",
+    "good": "fix",
+    "bad": "fixing",
+    "read": "Before a briefing I wrote three verbs on a card. Measure reminded me to explain the problem. Test led into our experiment. Decide prompted a request for approval. The card kept me focused while leaving room to answer questions in my own words.",
+    "task": "Plan and deliver a three-point briefing",
+    "words": [
+      {
+        "w": "outline the plan",
+        "m": "give the main steps",
+        "id": 360,
+        "tone": "Neutral",
+        "examples": [
+          "I can outline the plan.",
+          "Could you help me outline the plan?",
+          "I need to outline the plan today.",
+          "Let's see if I can outline the plan.",
+          "When should I outline the plan?"
+        ],
+        "example": "I can outline the plan.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 361,
+        "w": "publish",
+        "m": "make available",
+        "example": "We'll test the form, fix errors and publish the update.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 362,
+        "w": "briefing",
+        "m": "short information meeting",
+        "example": "Before a briefing I wrote three verbs on a card.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 363,
+        "w": "experiment",
+        "m": "test of an idea",
+        "example": "Test led into our experiment.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 364,
+        "w": "approval",
+        "m": "official agreement",
+        "example": "Decide prompted a request for approval.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "First, we'll identify the slowest step. Next, we'll try one change with a small group. Finally, we'll compare the results and decide whether to keep it."
+  },
+  {
+    "n": 74,
+    "title": "Adjusting communication for children, friends and senior professionals",
+    "rule": "Adapt vocabulary and request forms to the listener. Could softens a request while a short direct instruction helps a child.",
+    "a": "How should I ask the director?",
+    "b": "Could you review the plan today? With a friend I'd say, “Can you take a look?”",
+    "quiz": "How should I ask the director? ____ review the plan today? With a friend I'd say, “Can you take a look?”",
+    "good": "Could you",
+    "bad": "You could please to",
+    "read": "I explained a backup to three people. For a child I called it a spare copy. For a friend I showed how to restore a photo. For a director I explained how quickly the team could recover files and what the service would cost.",
+    "task": "Explain a backup to three audiences",
+    "words": [
+      {
+        "w": "adjust my tone",
+        "m": "change how I sound",
+        "id": 365,
+        "tone": "Neutral",
+        "examples": [
+          "I can adjust my tone.",
+          "Could you help me adjust my tone?",
+          "I need to adjust my tone today.",
+          "Let's see if I can adjust my tone.",
+          "When should I adjust my tone?"
+        ],
+        "example": "I can adjust my tone.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 366,
+        "w": "director",
+        "m": "senior leader",
+        "example": "How should I ask the director?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 367,
+        "w": "backup",
+        "m": "spare copy",
+        "example": "With a friend I'd say, “Can you take a look?” I explained a backup to three people.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 368,
+        "w": "restore",
+        "m": "bring back",
+        "example": "For a friend I showed how to restore a photo.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 369,
+        "w": "recover",
+        "m": "get back",
+        "example": "For a director I explained how quickly the team could recover files and what the service would cost.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      }
+    ],
+    "model": "For a child, a backup is a spare copy of a drawing. For a friend, it means a lost photo can be restored. For a director, it reduces the time staff lose after a failure."
+  },
+  {
+    "n": 75,
+    "title": "Telephone calls and appointment conversations",
+    "rule": "On a call introduce yourself with this is. Use would like plus to for a courteous booking request.",
+    "a": "Good morning, Hill Clinic. How can I help?",
+    "b": "This is Ravi. I'd like to move my appointment. Is Thursday afternoon available?",
+    "quiz": "Good morning, Hill Clinic. How can I help? This is Ravi. I'd like ____ my appointment. Is Thursday afternoon available?",
+    "good": "to move",
+    "bad": "moving",
+    "read": "The receptionist offered a quarter to four on Thursday. I repeated the date and time, then asked whether the appointment was by phone. It was in person at a new branch. I wrote down the address and asked for a text confirmation before hanging up.",
+    "task": "Move an appointment and repeat the details",
+    "words": [
+      {
+        "w": "make an appointment",
+        "m": "arrange a time to meet",
+        "id": 370,
+        "tone": "Neutral",
+        "examples": [
+          "I can make an appointment.",
+          "Could you help me make an appointment?",
+          "I need to make an appointment today.",
+          "Let's see if I can make an appointment.",
+          "When should I make an appointment?"
+        ],
+        "example": "I can make an appointment.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 371,
+        "w": "appointment",
+        "m": "arranged meeting",
+        "example": "I'd like to move my appointment.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 372,
+        "w": "afternoon",
+        "m": "time after noon",
+        "example": "Is Thursday afternoon available?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 373,
+        "w": "branch",
+        "m": "local office",
+        "example": "It was in person at a new branch.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 374,
+        "w": "confirmation",
+        "m": "message verifying details",
+        "example": "I wrote down the address and asked for a text confirmation before hanging up.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "Hello, this is Noor. Could I move my Monday appointment to Wednesday? Thank you for offering the afternoon slot. I'll be at the main clinic at three on Wednesday."
+  },
+  {
+    "n": 76,
+    "title": "Travel, railway stations and asking for directions",
+    "rule": "For directions ask where plus subject and verb inside could you tell me. Repeat the platform and destination.",
+    "a": "Can I help you find your train?",
+    "b": "Could you tell me where platform six is? I'm travelling to York with two large bags.",
+    "quiz": "Can I help you find your train? Could you tell me where platform six ____? I'm travelling to York with two large bags.",
+    "good": "is",
+    "bad": "does",
+    "read": "At the station a sign directed passengers over a footbridge. I asked a member of staff whether there was a step-free route. She showed me a lift beside the ticket office and warned me that the last two carriages would separate before York.",
+    "task": "Ask for an accessible route and confirm the carriage",
+    "words": [
+      {
+        "w": "ask for directions",
+        "m": "find out how to get somewhere",
+        "id": 375,
+        "tone": "Neutral",
+        "examples": [
+          "I can ask for directions.",
+          "Could you help me ask for directions?",
+          "I need to ask for directions today.",
+          "Let's see if I can ask for directions.",
+          "When should I ask for directions?"
+        ],
+        "example": "I can ask for directions.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 376,
+        "w": "platform",
+        "m": "place to board",
+        "example": "Could you tell me where platform six is?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 377,
+        "w": "footbridge",
+        "m": "bridge for walkers",
+        "example": "At the station a sign directed passengers over a footbridge.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 378,
+        "w": "step-free",
+        "m": "accessible without stairs",
+        "example": "I asked a member of staff whether there was a step-free route.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 379,
+        "w": "carriages",
+        "m": "sections of a train",
+        "example": "She showed me a lift beside the ticket office and warned me that the last two carriages would separate before York.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "Could you tell me how to reach platform four without stairs? I have a large suitcase. Just to confirm, I take the lift near the café and board the front carriage."
+  },
+  {
+    "n": 77,
+    "title": "Shopping, restaurants and service conversations",
+    "rule": "Use could I have to order and a polite contrast to correct a mix-up. Use some in a positive request.",
+    "a": "Is everything all right with your order?",
+    "b": "I ordered soup, but this is pasta. Could I have the soup instead, please?",
+    "quiz": "Is everything all right with your order? I ordered soup, but this is pasta. Could I ____ the soup instead, please?",
+    "good": "have",
+    "bad": "having",
+    "read": "I bought a sealed lunch before boarding a coach. The label listed nuts even though I had asked for a nut-free meal. I showed the receipt and explained the problem. The assistant checked with the kitchen and offered a refund when no safe replacement was available.",
+    "task": "Explain an incorrect order and request a remedy",
+    "words": [
+      {
+        "w": "request a refund",
+        "m": "ask for my money back",
+        "id": 380,
+        "tone": "Neutral",
+        "examples": [
+          "I can request a refund.",
+          "Could you help me request a refund?",
+          "I need to request a refund today.",
+          "Let's see if I can request a refund.",
+          "When should I request a refund?"
+        ],
+        "example": "I can request a refund.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 381,
+        "w": "instead",
+        "m": "as a replacement",
+        "example": "Could I have the soup instead, please?",
+        "tone": "Neutral",
+        "pos": "Adverb"
+      },
+      {
+        "id": 382,
+        "w": "sealed",
+        "m": "closed securely",
+        "example": "I bought a sealed lunch before boarding a coach.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 383,
+        "w": "receipt",
+        "m": "proof of purchase",
+        "example": "I showed the receipt and explained the problem.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 384,
+        "w": "refund",
+        "m": "money returned",
+        "example": "The assistant checked with the kitchen and offered a refund when no safe replacement was available.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "I ordered a vegetarian meal, but this one contains chicken. Could you check the order and bring the vegetarian option? If it's unavailable, I'd appreciate a refund."
+  },
+  {
+    "n": 78,
+    "title": "Professional self-introduction",
+    "rule": "Lead with role, area and value. Use a or an before a singular job title and a verb to show impact.",
+    "a": "Tell us a bit about yourself.",
+    "b": "I'm a Python developer. I build tools that help nurses find patient records quickly.",
+    "quiz": "Tell us a bit about yourself. I'm ____ Python developer. I build tools that help nurses find patient records quickly.",
+    "good": "a",
+    "bad": "an",
+    "read": "At a careers event I first introduced myself with a long list of programming languages. People nodded and moved on. Then I described a scheduling tool I had built for a clinic and the hours it saved. A hospital manager asked how it handled cancellations.",
+    "task": "Introduce your role using one concrete result",
+    "words": [
+      {
+        "w": "explain my role",
+        "m": "describe my responsibilities",
+        "id": 385,
+        "tone": "Neutral",
+        "examples": [
+          "I can explain my role.",
+          "Could you help me explain my role?",
+          "I need to explain my role today.",
+          "Let's see if I can explain my role.",
+          "When should I explain my role?"
+        ],
+        "example": "I can explain my role.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 386,
+        "w": "developer",
+        "m": "person who builds software",
+        "example": "I'm a Python developer.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 387,
+        "w": "records",
+        "m": "stored information",
+        "example": "I build tools that help nurses find patient records quickly.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 388,
+        "w": "scheduling",
+        "m": "arranging times",
+        "example": "Then I described a scheduling tool I had built for a clinic and the hours it saved.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 389,
+        "w": "cancellations",
+        "m": "plans called off",
+        "example": "A hospital manager asked how it handled cancellations.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "I'm a Python developer working on clinic scheduling. I built a reminder service that reduced missed appointments in our pilot. I'd like to apply the same approach to follow-up visits."
+  },
+  {
+    "n": 79,
+    "title": "Talking to colleagues and managers",
+    "rule": "Match the request to the decision maker. Ask peers for input and managers for approval. Use by for a deadline.",
+    "a": "What do you need from me?",
+    "b": "Could you approve the budget by Tuesday? Alex has already checked the figures.",
+    "quiz": "What do you need from me? Could you approve the budget ____ Tuesday? Alex has already checked the figures.",
+    "good": "by",
+    "bad": "until to",
+    "read": "A teammate noticed that our test environment was too small. I asked her to estimate the extra capacity. In my message to our manager I included the cost, the risk of waiting and the date we needed a decision. He asked for a cheaper option.",
+    "task": "Ask a peer for input and a manager for approval",
+    "words": [
+      {
+        "w": "seek approval",
+        "m": "ask for permission",
+        "id": 390,
+        "tone": "Neutral",
+        "examples": [
+          "I can seek approval.",
+          "Could you help me seek approval?",
+          "I need to seek approval today.",
+          "Let's see if I can seek approval.",
+          "When should I seek approval?"
+        ],
+        "example": "I can seek approval.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 391,
+        "w": "approve",
+        "m": "accept officially",
+        "example": "Could you approve the budget by Tuesday?",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 392,
+        "w": "budget",
+        "m": "planned spending",
+        "example": "Could you approve the budget by Tuesday?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 393,
+        "w": "capacity",
+        "m": "amount a system can handle",
+        "example": "I asked her to estimate the extra capacity.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 394,
+        "w": "option",
+        "m": "possible choice",
+        "example": "He asked for a cheaper option.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "Mei, could you check the cost estimate this morning? Once you confirm it, I'll ask our manager to approve the purchase by Thursday so we can start on time."
+  },
+  {
+    "n": 80,
+    "title": "Explaining work progress and project deadlines",
+    "rule": "Use present perfect for results so far, continuous for current work and expect to for a forecast. Separate risks from commitments.",
+    "a": "Are we on track for Friday?",
+    "b": "We've completed the API tests. We're checking permissions now and expect to finish tomorrow.",
+    "quiz": "Are we on track for Friday? We've ____ the API tests. We're checking permissions now and expect to finish tomorrow.",
+    "good": "completed",
+    "bad": "complete",
+    "read": "The database migration is halfway through. We've moved the customer records and are checking the order history. One large table is taking longer than expected. If the check runs past noon, we'll move the release to Monday and notify support before the evening shift.",
+    "task": "Give a status update with a risk and fallback",
+    "words": [
+      {
+        "w": "meet a deadline",
+        "m": "finish by the agreed time",
+        "id": 395,
+        "tone": "Neutral",
+        "examples": [
+          "I can meet a deadline.",
+          "Could you help me meet a deadline?",
+          "I need to meet a deadline today.",
+          "Let's see if I can meet a deadline.",
+          "When should I meet a deadline?"
+        ],
+        "example": "I can meet a deadline.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 396,
+        "w": "on track",
+        "m": "progressing as planned",
+        "example": "Are we on track for Friday?",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 397,
+        "w": "permissions",
+        "m": "access rights",
+        "example": "We're checking permissions now and expect to finish tomorrow.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 398,
+        "w": "migration",
+        "m": "moving data between systems",
+        "example": "The database migration is halfway through.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 399,
+        "w": "notify",
+        "m": "inform",
+        "example": "If the check runs past noon, we'll move the release to Monday and notify support before the evening shift.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      }
+    ],
+    "model": "We've finished importing the records. We're checking for duplicates now. If the review takes longer than expected, we'll move the launch to Friday and let customers know today."
+  },
+  {
+    "n": 81,
+    "title": "Participating in meetings and discussions",
+    "rule": "Enter a discussion with a short permission question. End with an owner and action. Shall we invites a group decision.",
+    "a": "Any thoughts before we move on?",
+    "b": "Could I add one point? We need an owner for testing. Shall we ask Mei?",
+    "quiz": "Any thoughts before we move on? Could I ____ one point? We need an owner for testing. Shall we ask Mei?",
+    "good": "add",
+    "bad": "adding",
+    "read": "During a system design meeting, two teams debated speed and cost. I summarised the trade-off and asked which mattered more during the pilot. We agreed to measure response time at peak demand. Mei volunteered to share the results before our next meeting.",
+    "task": "Join a discussion and confirm an action",
+    "words": [
+      {
+        "w": "take the lead",
+        "m": "accept responsibility for guiding others",
+        "id": 400,
+        "tone": "Neutral",
+        "examples": [
+          "I can take the lead.",
+          "Could you help me take the lead?",
+          "I need to take the lead today.",
+          "Let's see if I can take the lead.",
+          "When should I take the lead?"
+        ],
+        "example": "I can take the lead.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 401,
+        "w": "owner",
+        "m": "person responsible",
+        "example": "We need an owner for testing.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 402,
+        "w": "trade-off",
+        "m": "giving up one benefit for another",
+        "example": "I summarised the trade-off and asked which mattered more during the pilot.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 403,
+        "w": "pilot",
+        "m": "small initial trial",
+        "example": "I summarised the trade-off and asked which mattered more during the pilot.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 404,
+        "w": "peak demand",
+        "m": "highest level of use",
+        "example": "We agreed to measure response time at peak demand.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "Could I add one point about testing? We need to know how the service performs at lunchtime. Mei will run the test on Tuesday and share results before Wednesday's meeting."
+  },
+  {
+    "n": 82,
+    "title": "Professional emails and written communication",
+    "rule": "Put the request near the top. Use a comma after the greeting and separate independent sentences with full stops. Attachments need a clear purpose.",
+    "a": "What should the email ask for?",
+    "b": "Please review the attached estimate by noon. Let me know if any costs are missing.",
+    "quiz": "What should the email ask for? Please ____ the attached estimate by noon. Let me know if any costs are missing.",
+    "good": "review",
+    "bad": "reviewing",
+    "read": "Dear Jo, thank you for the revised proposal. Could you confirm whether the price includes training for five staff members? We need the total before our budget meeting on Friday. A reply by Thursday afternoon would help us prepare. Best wishes, Anu.",
+    "task": "Write a professional email requesting confirmation",
+    "words": [
+      {
+        "w": "attach a file",
+        "m": "include a document with a message",
+        "id": 405,
+        "tone": "Neutral",
+        "examples": [
+          "I can attach a file.",
+          "Could you help me attach a file?",
+          "I need to attach a file today.",
+          "Let's see if I can attach a file.",
+          "When should I attach a file?"
+        ],
+        "example": "I can attach a file.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 406,
+        "w": "attached",
+        "m": "included with a message",
+        "example": "Please review the attached estimate by noon.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 407,
+        "w": "proposal",
+        "m": "suggested plan",
+        "example": "Dear Jo, thank you for the revised proposal.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 408,
+        "w": "includes",
+        "m": "contains",
+        "example": "Could you confirm whether the price includes training for five staff members?",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 409,
+        "w": "reply",
+        "m": "answer",
+        "example": "A reply by Thursday afternoon would help us prepare.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "Dear Maya, thank you for your proposal. Could you send a revised estimate including support by Thursday? We need the total for Friday's budget meeting. Best wishes, Arun"
+  },
+  {
+    "n": 83,
+    "title": "Explaining complex technical concepts simply",
+    "rule": "Define a technical term by its function. Use like for an analogy and explain where the comparison ends.",
+    "a": "What's an API?",
+    "b": "It's like a menu that shows what you can request. Your app sends an order and gets a response.",
+    "quiz": "What's an API? It's like a menu that ____ what you can request. Your app sends an order and gets a response.",
+    "good": "shows",
+    "bad": "show",
+    "read": "A Python service receives a product number through an API. It looks up the matching record in a database and sends back a price. Think of a librarian finding a book by its code. Unlike a librarian, this service can only answer requests in formats it recognises.",
+    "task": "Explain a Python API and database with an analogy",
+    "words": [
+      {
+        "w": "look up a record",
+        "m": "search for stored information",
+        "id": 410,
+        "tone": "Neutral",
+        "examples": [
+          "I can look up a record.",
+          "Could you help me look up a record?",
+          "I need to look up a record today.",
+          "Let's see if I can look up a record.",
+          "When should I look up a record?"
+        ],
+        "example": "I can look up a record.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 411,
+        "w": "request",
+        "m": "ask for",
+        "example": "It's like a menu that shows what you can request.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 412,
+        "w": "response",
+        "m": "answer",
+        "example": "Your app sends an order and gets a response.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 413,
+        "w": "matching",
+        "m": "corresponding",
+        "example": "It looks up the matching record in a database and sends back a price.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 414,
+        "w": "formats",
+        "m": "ways of arranging information",
+        "example": "Unlike a librarian, this service can only answer requests in formats it recognises.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      }
+    ],
+    "model": "An API lets two programs exchange information. Think of ordering from a menu. Our Python service receives a product number, checks the database and sends the price back. It understands only requests in the agreed format."
+  },
+  {
+    "n": 84,
+    "title": "Communicating with non-technical clients",
+    "rule": "Replace jargon with an action and its benefit. Use can for capability and may for limitations.",
+    "a": "Can our AI answer questions about company policy?",
+    "b": "Yes. It searches your documents before drafting an answer. A person should still check important details.",
+    "quiz": "Can our AI answer questions about company policy? Yes. It ____ your documents before drafting an answer. A person should still check important details.",
+    "good": "searches",
+    "bad": "search",
+    "read": "Our client wanted a support assistant that used current guidance. We explained retrieval-augmented generation, or RAG, as finding relevant passages before writing a reply. If the search misses a policy change, the answer may be outdated. We agreed to show sources and let staff flag errors.",
+    "task": "Explain RAG to a client including one limitation",
+    "words": [
+      {
+        "w": "check the source",
+        "m": "verify where information came from",
+        "id": 415,
+        "tone": "Neutral",
+        "examples": [
+          "I can check the source.",
+          "Could you help me check the source?",
+          "I need to check the source today.",
+          "Let's see if I can check the source.",
+          "When should I check the source?"
+        ],
+        "example": "I can check the source.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 416,
+        "w": "policy",
+        "m": "official rule",
+        "example": "Can our AI answer questions about company policy?",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 417,
+        "w": "guidance",
+        "m": "advice or instructions",
+        "example": "Our client wanted a support assistant that used current guidance.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 418,
+        "w": "outdated",
+        "m": "no longer current",
+        "example": "If the search misses a policy change, the answer may be outdated.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 419,
+        "w": "sources",
+        "m": "places information comes from",
+        "example": "We agreed to show sources and let staff flag errors.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "Our assistant uses RAG to find relevant passages in your documents before drafting a reply. This can make policy questions easier to answer. It may miss a recent change, so please check the linked source before acting."
+  },
+  {
+    "n": 85,
+    "title": "Handling difficult conversations and misunderstandings",
+    "rule": "Use I understood plus a clause to report your interpretation. Acknowledge impact before proposing a repair.",
+    "a": "I thought delivery included installation.",
+    "b": "I'm sorry we weren't clear. Let me check the agreement and call you back today.",
+    "quiz": "I thought delivery included installation. I'm sorry we ____ clear. Let me check the agreement and call you back today.",
+    "good": "weren't",
+    "bad": "wasn't",
+    "read": "A customer expected a working system on delivery day. Our quote listed equipment only, but the sales email mentioned setup without a price. I acknowledged the confusion and asked what was most urgent. We arranged a temporary installation while both sides reviewed the original scope.",
+    "task": "Resolve a misunderstanding without assigning blame",
+    "words": [
+      {
+        "w": "clear things up",
+        "m": "resolve confusion",
+        "id": 420,
+        "tone": "Casual",
+        "examples": [
+          "I can clear things up.",
+          "Could you help me clear things up?",
+          "I need to clear things up today.",
+          "Let's see if I can clear things up.",
+          "When should I clear things up?"
+        ],
+        "example": "I can clear things up.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 421,
+        "w": "installation",
+        "m": "setting up equipment",
+        "example": "I thought delivery included installation.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 422,
+        "w": "agreement",
+        "m": "accepted terms",
+        "example": "Let me check the agreement and call you back today.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 423,
+        "w": "quote",
+        "m": "price offer",
+        "example": "Our quote listed equipment only, but the sales email mentioned setup without a price.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 424,
+        "w": "urgent",
+        "m": "needing attention quickly",
+        "example": "I acknowledged the confusion and asked what was most urgent.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      }
+    ],
+    "model": "I understood that installation was included, and I see why the separate charge was a surprise. I'll check the original agreement and call you by four with the options available."
+  },
+  {
+    "n": 86,
+    "title": "Interview questions and spontaneous responses",
+    "rule": "Answer directly, give a reason and illustrate it. Use a specific past action as evidence for a present strength.",
+    "a": "Why should we hire you?",
+    "b": "I bring practical experience with reliable services. In my last role I cut recovery time by half.",
+    "quiz": "Why should we hire you? I ____ practical experience with reliable services. In my last role I cut recovery time by half.",
+    "good": "bring",
+    "bad": "brings",
+    "read": "An interviewer asked about a tool I had never used. I explained what I knew about a similar system and described how I would test the unfamiliar one. When she changed the constraints, I paused to clarify the budget before revising my answer. She asked me to outline the first experiment.",
+    "task": "Answer an unexpected interview question honestly",
+    "words": [
+      {
+        "w": "think on my feet",
+        "m": "respond quickly without preparation",
+        "id": 425,
+        "tone": "Casual",
+        "examples": [
+          "I can think on my feet.",
+          "Could you help me think on my feet?",
+          "I need to think on my feet today.",
+          "Let's see if I can think on my feet.",
+          "When should I think on my feet?"
+        ],
+        "example": "I can think on my feet.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 426,
+        "w": "hire",
+        "m": "employ",
+        "example": "Why should we hire you?",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 427,
+        "w": "reliable",
+        "m": "dependable",
+        "example": "I bring practical experience with reliable services.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 428,
+        "w": "constraints",
+        "m": "limits",
+        "example": "When she changed the constraints, I paused to clarify the budget before revising my answer.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 429,
+        "w": "outline",
+        "m": "give the main steps",
+        "example": "She asked me to outline the first experiment.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      }
+    ],
+    "model": "I learn unfamiliar tools quickly. When our team changed databases, I built a small test project and wrote a migration checklist. That helped two colleagues move their work without losing records."
+  },
+  {
+    "n": 87,
+    "title": "Behavioural interviews using the STAR framework",
+    "rule": "Use STAR to separate situation, task, action and result. Use I for your actions and we for shared outcomes.",
+    "a": "Tell me about a time you handled a failure.",
+    "b": "Our site went down. I led the recovery, restored a backup and verified orders. We reopened in twenty minutes.",
+    "quiz": "Tell me about a time you handled a failure. Our site went down. I ____ the recovery, restored a backup and verified orders. We reopened in twenty minutes.",
+    "good": "led",
+    "bad": "lead",
+    "read": "During a sale, duplicate orders overwhelmed support. My task was to stop new duplicates without blocking genuine purchases. I traced repeated requests, added a check and asked support to verify a sample. The next day we saw no new duplicates in the reviewed orders. I also documented the response.",
+    "task": "Give a STAR answer with verifiable evidence",
+    "words": [
+      {
+        "w": "take action",
+        "m": "do something about a problem",
+        "id": 430,
+        "tone": "Neutral",
+        "examples": [
+          "I can take action.",
+          "Could you help me take action?",
+          "I need to take action today.",
+          "Let's see if I can take action.",
+          "When should I take action?"
+        ],
+        "example": "I can take action.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 431,
+        "w": "failure",
+        "m": "breakdown",
+        "example": "Tell me about a time you handled a failure.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 432,
+        "w": "duplicate",
+        "m": "repeated",
+        "example": "During a sale, duplicate orders overwhelmed support.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      },
+      {
+        "id": 433,
+        "w": "traced",
+        "m": "followed back to a source",
+        "example": "I traced repeated requests, added a check and asked support to verify a sample.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 434,
+        "w": "documented",
+        "m": "recorded in writing",
+        "example": "I also documented the response.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      }
+    ],
+    "model": "During a busy release, customers received duplicate emails. I was responsible for stopping them. I paused the queue, checked the logs and added a duplicate check. We resumed delivery that afternoon with no repeats in our sample."
+  },
+  {
+    "n": 88,
+    "title": "Presentations and public speaking",
+    "rule": "Signal structure with first, next and finally. Use one complete sentence per key claim and pause after numbers.",
+    "a": "What should the audience remember?",
+    "b": "Our trial saved ten hours a week. Today I'll show how it worked and where we can expand it.",
+    "quiz": "What should the audience remember? Our trial ____ ten hours a week. Today I'll show how it worked and where we can expand it.",
+    "good": "saved",
+    "bad": "save",
+    "read": "We started our presentation with a question about time spent searching for files. A short demonstration showed how a shared index worked. We then compared search times before and after the trial, noting that only one department took part. We closed by asking for a second pilot.",
+    "task": "Present a result, a limitation and a call to action",
+    "words": [
+      {
+        "w": "sum up the results",
+        "m": "state the main findings",
+        "id": 435,
+        "tone": "Neutral",
+        "examples": [
+          "I can sum up the results.",
+          "Could you help me sum up the results?",
+          "I need to sum up the results today.",
+          "Let's see if I can sum up the results.",
+          "When should I sum up the results?"
+        ],
+        "example": "I can sum up the results.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 436,
+        "w": "expand",
+        "m": "extend",
+        "example": "Today I'll show how it worked and where we can expand it.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 437,
+        "w": "index",
+        "m": "organised list",
+        "example": "A short demonstration showed how a shared index worked.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 438,
+        "w": "department",
+        "m": "division of an organisation",
+        "example": "We then compared search times before and after the trial, noting that only one department took part.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 439,
+        "w": "pilot",
+        "m": "small test project",
+        "example": "We closed by asking for a second pilot.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      }
+    ],
+    "model": "Our pilot reduced waiting time by ten minutes per visit. We tested a shorter check-in form at one clinic. Because the sample was small, I recommend a second trial before we expand."
+  },
+  {
+    "n": 89,
+    "title": "Extended unscripted real-world conversations",
+    "rule": "Summarise the other person's point before changing direction. Use a conditional offer to negotiate a compromise.",
+    "a": "We need the full product next week, but our budget is fixed.",
+    "b": "If we reduce the scope, we can meet that date. Which feature matters most to your customers?",
+    "quiz": "We need the full product next week, but our budget is fixed. If we ____ the scope, we can meet that date. Which feature matters most to your customers?",
+    "good": "reduce",
+    "bad": "reduces",
+    "read": "A client needed a demonstration for investors while our engineers needed another month for security checks. I confirmed that the meeting required no real customer data. We agreed to show a prototype with fictional records, explain its limits and schedule a separate review before launch. I sent a written summary afterward.",
+    "task": "Negotiate a deadline, handle an objection and recap",
+    "words": [
+      {
+        "w": "reach an agreement",
+        "m": "find a solution both sides accept",
+        "id": 440,
+        "tone": "Neutral",
+        "examples": [
+          "I can reach an agreement.",
+          "Could you help me reach an agreement?",
+          "I need to reach an agreement today.",
+          "Let's see if I can reach an agreement.",
+          "When should I reach an agreement?"
+        ],
+        "example": "I can reach an agreement.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 441,
+        "w": "scope",
+        "m": "extent of work",
+        "example": "If we reduce the scope, we can meet that date.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 442,
+        "w": "investors",
+        "m": "people providing funding",
+        "example": "A client needed a demonstration for investors while our engineers needed another month for security checks.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 443,
+        "w": "prototype",
+        "m": "early working model",
+        "example": "We agreed to show a prototype with fictional records, explain its limits and schedule a separate review before launch.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 444,
+        "w": "fictional",
+        "m": "invented",
+        "example": "We agreed to show a prototype with fictional records, explain its limits and schedule a separate review before launch.",
+        "tone": "Neutral",
+        "pos": "Adjective"
+      }
+    ],
+    "model": "We agreed that the investors need a demonstration next Friday. To protect customer data, we'll use a prototype with fictional records. You'll confirm the two features to show, and I'll send a rehearsal link on Wednesday."
+  },
+  {
+    "n": 90,
+    "title": "Final seven-skill assessment and personalised future learning plan",
+    "rule": "Connect past evidence, current ability and a future goal. Choose a measurable next step and a date to review it.",
+    "a": "How has your communication changed, and what comes next?",
+    "b": "I used to avoid calls. Now I can explain risks clearly. Next month I'll lead two client meetings.",
+    "quiz": "How has your communication changed, and what comes next? I used to avoid calls. Now I ____ risks clearly. Next month I'll lead two client meetings.",
+    "good": "can explain",
+    "bad": "can explaining",
+    "read": "At the start of the course I wrote every sentence before a call. Last Friday I answered a question I had not expected, checked the listener's understanding and agreed on a deadline. My recording still contains long pauses around numbers. For the next month I'll practise giving estimates twice a week and compare two recordings every Sunday.",
+    "task": "Present your growth, answer a challenge and write a four-week plan",
+    "words": [
+      {
+        "w": "set a goal",
+        "m": "choose a result to work towards",
+        "id": 445,
+        "tone": "Neutral",
+        "examples": [
+          "I can set a goal.",
+          "Could you help me set a goal?",
+          "I need to set a goal today.",
+          "Let's see if I can set a goal.",
+          "When should I set a goal?"
+        ],
+        "example": "I can set a goal.",
+        "pos": "Verb phrase"
+      },
+      {
+        "id": 446,
+        "w": "avoid",
+        "m": "stay away from",
+        "example": "I used to avoid calls.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      },
+      {
+        "id": 447,
+        "w": "risks",
+        "m": "possible problems",
+        "example": "Now I can explain risks clearly.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 448,
+        "w": "estimates",
+        "m": "rough calculations",
+        "example": "For the next month I'll practise giving estimates twice a week and compare two recordings every Sunday.",
+        "tone": "Neutral",
+        "pos": "Noun"
+      },
+      {
+        "id": 449,
+        "w": "compare",
+        "m": "look for similarities and differences",
+        "example": "For the next month I'll practise giving estimates twice a week and compare two recordings every Sunday.",
+        "tone": "Neutral",
+        "pos": "Verb"
+      }
+    ],
+    "model": "I can now explain project delays without a script. I still pause when giving estimates. For four weeks I'll record two updates each week, check the numbers with a partner and compare my first and last recordings."
+  }
+]
