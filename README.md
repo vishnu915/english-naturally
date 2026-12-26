@@ -43,3 +43,9 @@ LocalStorage holds lesson status, timers, quizzes, drafts, notes and preferences
 - main.jsx contains React views, React Router, Zustand state and Recharts analytics. style.css uses Tailwind and custom responsive styles. mountain.svg is the dashboard illustration.
 - To edit course sources, update titles, lessons, context, words and models in matching line order. Run python3 generate.py to regenerate course.json, then run the tests. Python is unnecessary for normal installation and use.
 - The grammar library uses concise reference notes, examples and practice links. Some concepts share examples. Vocabulary usage guidance is partly shared by part of speech. The curriculum has structural tests but has not undergone independent classroom evaluation.
+
+## Vercel deployment
+
+Import the GitHub repository using the repository root and the main branch for production. The checked-in vercel.json sets the Vite preset, installs from package-lock.json with npm ci and publishes dist. No environment variables are required. For a new project, use Node.js 24. Hash routes work without server rewrites.
+
+Progress is stored by site origin. To move progress from GitHub Pages to Vercel, export a backup from Settings on the old site and import it on the new site.
